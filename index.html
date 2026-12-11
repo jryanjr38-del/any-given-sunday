@@ -328,6 +328,7 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.92em;col
   <p class="sec-sub" id="wu-sub">A recap is drafted every Tuesday morning once the week is scored. Write-ups live in <code>writeups.json</code> — edit that file on GitHub and the site redeploys itself.</p>
 
 
+  <div class="tabs" id="wu-tabs" role="tablist" aria-label="Write-up seasons"></div>
   <div class="wu-layout">
     <article class="wu-main" id="wu-main"></article>
     <aside class="wu-archive" id="wu-archive"></aside>
@@ -695,14 +696,40 @@ function render(){
   })();
 
   /* ---- write-ups ---- */
+  /* One tab per season, newest first, so past years stay readable after a new
+     season starts. The archive list beside the reader shows that season only. */
   (function(){
     const wuKey = w => `${w.season}-${String(w.week).padStart(2,'0')}`;
     const label = w => w.week === 0 ? `${w.season} Preseason` : `${w.season} · Week ${w.week}`;
     const when = w => w.date ? new Date(w.date + 'T12:00:00').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'}) : '';
-    const posts = WRITEUPS.slice().sort((a,b)=> wuKey(b).localeCompare(wuKey(a)));
+    const all = WRITEUPS.slice().sort((a,b)=> wuKey(b).localeCompare(wuKey(a)));
     const main = document.getElementById('wu-main');
     const arch = document.getElementById('wu-archive');
-    let current = 0;
+    const tabs = document.getElementById('wu-tabs');
+    const seasons = [...new Set(all.map(w => String(w.season)))]
+      .sort((a,b)=> (+b || 0) - (+a || 0) || a.localeCompare(b));
+    let season = seasons[0], posts = [], current = 0;
+
+    tabs.innerHTML = '';
+    seasons.forEach(s=>{
+      const n = all.filter(w => String(w.season) === s).length;
+      const b = el('button', null, esc(s));
+      b.type = 'button';
+      b.dataset.season = s;
+      b.setAttribute('role','tab');
+      b.title = `${n} ${n === 1 ? 'write-up' : 'write-ups'}`;
+      b.onclick = ()=>{ pick(s); };
+      tabs.appendChild(b);
+    });
+    tabs.hidden = !seasons.length;
+
+    function pick(s){
+      season = s; current = 0;
+      posts = all.filter(w => String(w.season) === s);
+      [...tabs.children].forEach(b=> b.setAttribute('aria-selected', String(b.dataset.season === s)));
+      draw();
+    }
+
     function draw(){
       const w = posts[current];
       if(!w){
@@ -715,7 +742,7 @@ function render(){
          <p class="wu-by">${w.author ? esc(w.author) : 'Unsigned'}${when(w) ? ' · ' + when(w) : ''}</p>
          <div class="wu-body">${String(w.body).split(/\n{2,}/).map(p=>`<p>${esc(p.trim()).replace(/\n/g,'<br>')}</p>`).join('')}</div>`;
       if(posts.length > 1){
-        arch.innerHTML = '<h4>Archive</h4>';
+        arch.innerHTML = `<h4>${esc(season)} Archive</h4>`;
         const ul = el('ul');
         posts.forEach((p,i)=>{
           const li = el('li');
@@ -727,7 +754,7 @@ function render(){
         arch.appendChild(ul);
       } else { arch.innerHTML = ''; }
     }
-    draw();
+    if(seasons.length) pick(season); else draw();
   })();
 
   const gen = (D.meta && D.meta.generated) || '';
