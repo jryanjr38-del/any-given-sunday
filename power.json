@@ -1,7 +1,7 @@
 {
  "meta": {
   "season": 2026,
-  "generated": "2026-12-16T05:35:49.594Z",
+  "generated": "2026-12-22T18:52:13.640Z",
   "leagueId": "1329967656165462016",
   "source": "KeepTradeCut league power rankings",
   "sourceUrl": "https://keeptradecut.com/dynasty/power-rankings/league-overview?leagueId=1329967656165462016&platform=2",
@@ -10,11 +10,441 @@
  "rankings": [
   {
    "rank": 1,
-   "rawRank": 4,
+   "rawRank": 2,
    "score": 99,
-   "total": 167847,
-   "adjTotal": 53295,
-   "avgAge": 26.3,
+   "total": 178172,
+   "adjTotal": 52732,
+   "avgAge": 25.9,
+   "groups": {
+    "qb": [
+     {
+      "name": "Joe Burrow",
+      "pos": "QB",
+      "team": "CIN",
+      "age": 30,
+      "value": 6214,
+      "rank": 3,
+      "rookie": false
+     },
+     {
+      "name": "Jaxson Dart",
+      "pos": "QB",
+      "team": "NYG",
+      "age": 23.6,
+      "value": 4702,
+      "rank": 13,
+      "rookie": false
+     },
+     {
+      "name": "Sam Darnold",
+      "pos": "QB",
+      "team": "SEA",
+      "age": 29.5,
+      "value": 3390,
+      "rank": 22,
+      "rookie": false
+     },
+     {
+      "name": "Anthony Richardson",
+      "pos": "QB",
+      "team": "IND",
+      "age": 24.6,
+      "value": 2562,
+      "rank": 33,
+      "rookie": false
+     },
+     {
+      "name": "Jacoby Brissett",
+      "pos": "QB",
+      "team": "BAL",
+      "age": 34,
+      "value": 2125,
+      "rank": 36,
+      "rookie": false
+     }
+    ],
+    "rb": [
+     {
+      "name": "Blake Corum",
+      "pos": "RB",
+      "team": "LAR",
+      "age": 26,
+      "value": 5689,
+      "rank": 14,
+      "rookie": false
+     },
+     {
+      "name": "Javonte Williams",
+      "pos": "RB",
+      "team": "DAL",
+      "age": 26.6,
+      "value": 5583,
+      "rank": 15,
+      "rookie": false
+     },
+     {
+      "name": "Breece Hall",
+      "pos": "RB",
+      "team": "NYJ",
+      "age": 25.5,
+      "value": 5448,
+      "rank": 16,
+      "rookie": false
+     },
+     {
+      "name": "Chase Brown",
+      "pos": "RB",
+      "team": "CIN",
+      "age": 26.7,
+      "value": 4905,
+      "rank": 22,
+      "rookie": false
+     },
+     {
+      "name": "Braelon Allen",
+      "pos": "RB",
+      "team": "NYJ",
+      "age": 22.9,
+      "value": 4683,
+      "rank": 25,
+      "rookie": false
+     },
+     {
+      "name": "Kyle Monangai",
+      "pos": "RB",
+      "team": "CHI",
+      "age": 24.5,
+      "value": 4679,
+      "rank": 26,
+      "rookie": false
+     },
+     {
+      "name": "Jordan Mason",
+      "pos": "RB",
+      "team": "MIN",
+      "age": 27.6,
+      "value": 3340,
+      "rank": 47,
+      "rookie": false
+     },
+     {
+      "name": "Audric Estime",
+      "pos": "RB",
+      "team": "NOS",
+      "age": 23.3,
+      "value": 2521,
+      "rank": 61,
+      "rookie": false
+     },
+     {
+      "name": "Kaytron Allen",
+      "pos": "RB",
+      "team": "MIA",
+      "age": 23.9,
+      "value": 2251,
+      "rank": 71,
+      "rookie": true
+     },
+     {
+      "name": "Adam Randall",
+      "pos": "RB",
+      "team": "BAL",
+      "age": 22.4,
+      "value": 2202,
+      "rank": 72,
+      "rookie": true
+     },
+     {
+      "name": "Trevor Etienne",
+      "pos": "RB",
+      "team": "CAR",
+      "age": 22.4,
+      "value": 2169,
+      "rank": 77,
+      "rookie": false
+     }
+    ],
+    "wr": [
+     {
+      "name": "Malik Nabers",
+      "pos": "WR",
+      "team": "NYG",
+      "age": 23.4,
+      "value": 7381,
+      "rank": 5,
+      "rookie": false
+     },
+     {
+      "name": "Puka Nacua",
+      "pos": "WR",
+      "team": "LAR",
+      "age": 25.6,
+      "value": 7343,
+      "rank": 6,
+      "rookie": false
+     },
+     {
+      "name": "Tetairoa McMillan",
+      "pos": "WR",
+      "team": "CAR",
+      "age": 23.7,
+      "value": 6611,
+      "rank": 10,
+      "rookie": false
+     },
+     {
+      "name": "Drake London",
+      "pos": "WR",
+      "team": "ATL",
+      "age": 25.4,
+      "value": 6589,
+      "rank": 11,
+      "rookie": false
+     },
+     {
+      "name": "Garrett Wilson",
+      "pos": "WR",
+      "team": "NYJ",
+      "age": 26.4,
+      "value": 5945,
+      "rank": 20,
+      "rookie": false
+     },
+     {
+      "name": "Ted Hurst",
+      "pos": "WR",
+      "team": "TBB",
+      "age": 22.4,
+      "value": 3766,
+      "rank": 51,
+      "rookie": true
+     },
+     {
+      "name": "Malik Washington",
+      "pos": "WR",
+      "team": "MIA",
+      "age": 25.9,
+      "value": 3414,
+      "rank": 61,
+      "rookie": false
+     },
+     {
+      "name": "Wan'Dale Robinson",
+      "pos": "WR",
+      "team": "TEN",
+      "age": 25.9,
+      "value": 3380,
+      "rank": 62,
+      "rookie": false
+     },
+     {
+      "name": "Chimere Dike",
+      "pos": "WR",
+      "team": "TEN",
+      "age": 25,
+      "value": 3064,
+      "rank": 80,
+      "rookie": false
+     },
+     {
+      "name": "Jalen McMillan",
+      "pos": "WR",
+      "team": "TBB",
+      "age": 25,
+      "value": 2983,
+      "rank": 86,
+      "rookie": false
+     },
+     {
+      "name": "Rashid Shaheed",
+      "pos": "WR",
+      "team": "SEA",
+      "age": 28.3,
+      "value": 2482,
+      "rank": 101,
+      "rookie": false
+     },
+     {
+      "name": "Treylon Burks",
+      "pos": "WR",
+      "team": "WAS",
+      "age": 26.7,
+      "value": 2447,
+      "rank": 105,
+      "rookie": false
+     },
+     {
+      "name": "Tutu Atwell",
+      "pos": "WR",
+      "team": "LAR",
+      "age": 27.2,
+      "value": 1804,
+      "rank": 128,
+      "rookie": false
+     }
+    ],
+    "te": [
+     {
+      "name": "Trey McBride",
+      "pos": "TE",
+      "team": "ARI",
+      "age": 27.1,
+      "value": 7315,
+      "rank": 2,
+      "rookie": false
+     },
+     {
+      "name": "Colston Loveland",
+      "pos": "TE",
+      "team": "CHI",
+      "age": 22.7,
+      "value": 5765,
+      "rank": 3,
+      "rookie": false
+     },
+     {
+      "name": "Isaiah Likely",
+      "pos": "TE",
+      "team": "NYG",
+      "age": 26.7,
+      "value": 5511,
+      "rank": 5,
+      "rookie": false
+     },
+     {
+      "name": "Dallas Goedert",
+      "pos": "TE",
+      "team": "PHI",
+      "age": 32,
+      "value": 2808,
+      "rank": 26,
+      "rookie": false
+     },
+     {
+      "name": "Cade Otton",
+      "pos": "TE",
+      "team": "TBB",
+      "age": 27.7,
+      "value": 2501,
+      "rank": 34,
+      "rookie": false
+     }
+    ],
+    "picks": [
+     {
+      "name": "2029 1st from The Uncletaker",
+      "year": "2029",
+      "round": 1,
+      "value": 5002,
+      "from": "The Uncletaker"
+     },
+     {
+      "name": "2027 2nd from The Uncletaker",
+      "year": "2027",
+      "round": 2,
+      "value": 4569,
+      "from": "The Uncletaker"
+     },
+     {
+      "name": "2028 2nd from The Uncletaker",
+      "year": "2028",
+      "round": 2,
+      "value": 4122,
+      "from": "The Uncletaker"
+     },
+     {
+      "name": "2029 2nd from The Uncletaker",
+      "year": "2029",
+      "round": 2,
+      "value": 3885,
+      "from": "The Uncletaker"
+     },
+     {
+      "name": "2027 3rd from The Uncletaker",
+      "year": "2027",
+      "round": 3,
+      "value": 3308,
+      "from": "The Uncletaker"
+     },
+     {
+      "name": "2028 3rd from The Uncletaker",
+      "year": "2028",
+      "round": 3,
+      "value": 3040,
+      "from": "The Uncletaker"
+     },
+     {
+      "name": "2027 4th from The Uncletaker",
+      "year": "2027",
+      "round": 4,
+      "value": 2950,
+      "from": "The Uncletaker"
+     },
+     {
+      "name": "2029 3rd from The Uncletaker",
+      "year": "2029",
+      "round": 3,
+      "value": 2688,
+      "from": "The Uncletaker"
+     },
+     {
+      "name": "2028 4th from The Uncletaker",
+      "year": "2028",
+      "round": 4,
+      "value": 2672,
+      "from": "The Uncletaker"
+     },
+     {
+      "name": "2029 4th from The Uncletaker",
+      "year": "2029",
+      "round": 4,
+      "value": 2364,
+      "from": "The Uncletaker"
+     }
+    ]
+   },
+   "rid": 4,
+   "groupValues": {
+    "qb": 18993,
+    "rb": 43470,
+    "wr": 57209,
+    "te": 23900,
+    "picks": 34600
+   },
+   "counts": {
+    "qb": 5,
+    "rb": 11,
+    "wr": 13,
+    "te": 5,
+    "picks": 10
+   },
+   "best": [
+    {
+     "name": "Malik Nabers",
+     "pos": "WR",
+     "value": 7381
+    },
+    {
+     "name": "Puka Nacua",
+     "pos": "WR",
+     "value": 7343
+    },
+    {
+     "name": "Trey McBride",
+     "pos": "TE",
+     "value": 7315
+    }
+   ],
+   "team": "The Uncletaker",
+   "move": 1
+  },
+  {
+   "rank": 2,
+   "rawRank": 4,
+   "score": 97,
+   "total": 167081,
+   "adjTotal": 52110,
+   "avgAge": 26,
    "groups": {
     "qb": [
      {
@@ -22,7 +452,7 @@
       "pos": "QB",
       "team": "WAS",
       "age": 26,
-      "value": 5355,
+      "value": 5352,
       "rank": 8,
       "rookie": false
      },
@@ -31,7 +461,7 @@
       "pos": "QB",
       "team": "LAC",
       "age": 28.8,
-      "value": 3931,
+      "value": 3958,
       "rank": 18,
       "rookie": false
      },
@@ -40,7 +470,7 @@
       "pos": "QB",
       "team": "LAR",
       "age": 24,
-      "value": 3330,
+      "value": 3324,
       "rank": 24,
       "rookie": true
      },
@@ -49,8 +479,8 @@
       "pos": "QB",
       "team": "NYG",
       "age": 23.9,
-      "value": 3103,
-      "rank": 27,
+      "value": 3114,
+      "rank": 26,
       "rookie": false
      },
      {
@@ -58,7 +488,7 @@
       "pos": "QB",
       "team": "ARI",
       "age": 25.1,
-      "value": 2597,
+      "value": 2593,
       "rank": 32,
       "rookie": true
      },
@@ -67,7 +497,7 @@
       "pos": "QB",
       "team": "NYJ",
       "age": 36.2,
-      "value": 1880,
+      "value": 1881,
       "rank": 38,
       "rookie": false
      },
@@ -76,7 +506,7 @@
       "pos": "QB",
       "team": "ARI",
       "age": 25.7,
-      "value": 1233,
+      "value": 1256,
       "rank": 49,
       "rookie": false
      }
@@ -96,17 +526,8 @@
       "pos": "RB",
       "team": "KCC",
       "age": 26.2,
-      "value": 7289,
+      "value": 7240,
       "rank": 3,
-      "rookie": false
-     },
-     {
-      "name": "Bucky Irving",
-      "pos": "RB",
-      "team": "TBB",
-      "age": 24.3,
-      "value": 6628,
-      "rank": 4,
       "rookie": false
      },
      {
@@ -114,8 +535,8 @@
       "pos": "RB",
       "team": "LAR",
       "age": 26.3,
-      "value": 5083,
-      "rank": 21,
+      "value": 5037,
+      "rank": 20,
       "rookie": false
      },
      {
@@ -123,8 +544,17 @@
       "pos": "RB",
       "team": "SEA",
       "age": 25.9,
-      "value": 4896,
-      "rank": 22,
+      "value": 5001,
+      "rank": 21,
+      "rookie": false
+     },
+     {
+      "name": "Bucky Irving",
+      "pos": "RB",
+      "team": "TBB",
+      "age": 24.3,
+      "value": 4465,
+      "rank": 28,
       "rookie": false
      },
      {
@@ -132,8 +562,8 @@
       "pos": "RB",
       "team": "NEP",
       "age": 28.8,
-      "value": 4253,
-      "rank": 31,
+      "value": 4165,
+      "rank": 34,
       "rookie": false
      },
      {
@@ -141,8 +571,8 @@
       "pos": "RB",
       "team": "LAC",
       "age": 24.9,
-      "value": 2874,
-      "rank": 54,
+      "value": 2861,
+      "rank": 56,
       "rookie": false
      },
      {
@@ -150,8 +580,8 @@
       "pos": "RB",
       "team": "GBP",
       "age": 25.9,
-      "value": 2217,
-      "rank": 72,
+      "value": 2177,
+      "rank": 75,
       "rookie": false
      }
     ],
@@ -161,7 +591,7 @@
       "pos": "WR",
       "team": "CIN",
       "age": 26.8,
-      "value": 9173,
+      "value": 9128,
       "rank": 2,
       "rookie": false
      },
@@ -170,7 +600,7 @@
       "pos": "WR",
       "team": "GBP",
       "age": 23.4,
-      "value": 6743,
+      "value": 6794,
       "rank": 9,
       "rookie": false
      },
@@ -179,7 +609,7 @@
       "pos": "WR",
       "team": "HOU",
       "age": 27.7,
-      "value": 5987,
+      "value": 5976,
       "rank": 19,
       "rookie": false
      },
@@ -188,7 +618,7 @@
       "pos": "WR",
       "team": "PHI",
       "age": 22.5,
-      "value": 5142,
+      "value": 5224,
       "rank": 29,
       "rookie": true
      },
@@ -197,7 +627,7 @@
       "pos": "WR",
       "team": "KCC",
       "age": 25.3,
-      "value": 4710,
+      "value": 4686,
       "rank": 34,
       "rookie": false
      },
@@ -206,7 +636,7 @@
       "pos": "WR",
       "team": "NEP",
       "age": 26,
-      "value": 3067,
+      "value": 3046,
       "rank": 81,
       "rookie": false
      },
@@ -215,7 +645,7 @@
       "pos": "WR",
       "team": "HOU",
       "age": 24.6,
-      "value": 2896,
+      "value": 2843,
       "rank": 89,
       "rookie": false
      },
@@ -224,7 +654,16 @@
       "pos": "WR",
       "team": "CHI",
       "age": 22.8,
-      "value": 2692,
+      "value": 2712,
+      "rank": 92,
+      "rookie": true
+     },
+     {
+      "name": "Kevin Coleman",
+      "pos": "WR",
+      "team": "MIA",
+      "age": 23.3,
+      "value": 2707,
       "rank": 93,
       "rookie": true
      },
@@ -233,7 +672,7 @@
       "pos": "WR",
       "team": "TBB",
       "age": 30.8,
-      "value": 2391,
+      "value": 2367,
       "rank": 111,
       "rookie": false
      },
@@ -242,8 +681,8 @@
       "pos": "WR",
       "team": "SEA",
       "age": 33.5,
-      "value": 1690,
-      "rank": 137,
+      "value": 1643,
+      "rank": 139,
       "rookie": false
      },
      {
@@ -251,17 +690,8 @@
       "pos": "WR",
       "team": "TEN",
       "age": 24.7,
-      "value": 1480,
-      "rank": 149,
-      "rookie": false
-     },
-     {
-      "name": "Kendrick Bourne",
-      "pos": "WR",
-      "team": "ARI",
-      "age": 31.4,
-      "value": 1472,
-      "rank": 150,
+      "value": 1552,
+      "rank": 146,
       "rookie": false
      }
     ],
@@ -271,7 +701,7 @@
       "pos": "TE",
       "team": "CLE",
       "age": 22.4,
-      "value": 5549,
+      "value": 5667,
       "rank": 4,
       "rookie": false
      },
@@ -280,7 +710,7 @@
       "pos": "TE",
       "team": "MIN",
       "age": 29.4,
-      "value": 3602,
+      "value": 3625,
       "rank": 16,
       "rookie": false
      },
@@ -289,7 +719,7 @@
       "pos": "TE",
       "team": "LAC",
       "age": 23.5,
-      "value": 3099,
+      "value": 3128,
       "rank": 23,
       "rookie": false
      },
@@ -298,7 +728,7 @@
       "pos": "TE",
       "team": "NOS",
       "age": 23.4,
-      "value": 2165,
+      "value": 2205,
       "rank": 39,
       "rookie": true
      }
@@ -308,35 +738,35 @@
       "name": "2027 1st from Kenzos",
       "year": "2027",
       "round": 1,
-      "value": 5915,
+      "value": 5906,
       "from": "Kenzos"
      },
      {
       "name": "2028 1st from Kenzos",
       "year": "2028",
       "round": 1,
-      "value": 5405,
+      "value": 5418,
       "from": "Kenzos"
      },
      {
       "name": "2029 1st from Kenzos",
       "year": "2029",
       "round": 1,
-      "value": 4965,
+      "value": 5002,
       "from": "Kenzos"
      },
      {
       "name": "2028 2nd from Kenzos",
       "year": "2028",
       "round": 2,
-      "value": 4152,
+      "value": 4122,
       "from": "Kenzos"
      },
      {
       "name": "2029 2nd from Kenzos",
       "year": "2029",
       "round": 2,
-      "value": 3873,
+      "value": 3885,
       "from": "Kenzos"
      },
      {
@@ -350,7 +780,7 @@
       "name": "2028 3rd from Kenzos",
       "year": "2028",
       "round": 3,
-      "value": 3030,
+      "value": 3040,
       "from": "Kenzos"
      },
      {
@@ -364,32 +794,32 @@
       "name": "2029 3rd from Kenzos",
       "year": "2029",
       "round": 3,
-      "value": 2696,
+      "value": 2688,
       "from": "Kenzos"
      },
      {
       "name": "2028 4th from Kenzos",
       "year": "2028",
       "round": 4,
-      "value": 2666,
+      "value": 2672,
       "from": "Kenzos"
      },
      {
       "name": "2029 4th from Kenzos",
       "year": "2029",
       "round": 4,
-      "value": 2361,
+      "value": 2364,
       "from": "Kenzos"
      }
     ]
    },
    "rid": 6,
    "groupValues": {
-    "qb": 21429,
-    "rb": 43239,
-    "wr": 47443,
-    "te": 14415,
-    "picks": 41321
+    "qb": 21478,
+    "rb": 40945,
+    "wr": 48678,
+    "te": 14625,
+    "picks": 41355
    },
    "counts": {
     "qb": 7,
@@ -407,453 +837,23 @@
     {
      "name": "Ja'Marr Chase",
      "pos": "WR",
-     "value": 9173
+     "value": 9128
     },
     {
      "name": "Kenneth Walker III",
      "pos": "RB",
-     "value": 7289
+     "value": 7240
     }
    ],
    "team": "Kenzos",
-   "move": 0
-  },
-  {
-   "rank": 2,
-   "rawRank": 2,
-   "score": 97,
-   "total": 177723,
-   "adjTotal": 52415,
-   "avgAge": 25.9,
-   "groups": {
-    "qb": [
-     {
-      "name": "Joe Burrow",
-      "pos": "QB",
-      "team": "CIN",
-      "age": 30,
-      "value": 6248,
-      "rank": 2,
-      "rookie": false
-     },
-     {
-      "name": "Jaxson Dart",
-      "pos": "QB",
-      "team": "NYG",
-      "age": 23.6,
-      "value": 4687,
-      "rank": 13,
-      "rookie": false
-     },
-     {
-      "name": "Sam Darnold",
-      "pos": "QB",
-      "team": "SEA",
-      "age": 29.5,
-      "value": 3396,
-      "rank": 22,
-      "rookie": false
-     },
-     {
-      "name": "Anthony Richardson",
-      "pos": "QB",
-      "team": "IND",
-      "age": 24.6,
-      "value": 2521,
-      "rank": 33,
-      "rookie": false
-     },
-     {
-      "name": "Jacoby Brissett",
-      "pos": "QB",
-      "team": "BAL",
-      "age": 34,
-      "value": 2120,
-      "rank": 36,
-      "rookie": false
-     }
-    ],
-    "rb": [
-     {
-      "name": "Blake Corum",
-      "pos": "RB",
-      "team": "LAR",
-      "age": 26,
-      "value": 5647,
-      "rank": 14,
-      "rookie": false
-     },
-     {
-      "name": "Javonte Williams",
-      "pos": "RB",
-      "team": "DAL",
-      "age": 26.6,
-      "value": 5538,
-      "rank": 16,
-      "rookie": false
-     },
-     {
-      "name": "Breece Hall",
-      "pos": "RB",
-      "team": "NYJ",
-      "age": 25.5,
-      "value": 5470,
-      "rank": 17,
-      "rookie": false
-     },
-     {
-      "name": "Chase Brown",
-      "pos": "RB",
-      "team": "CIN",
-      "age": 26.7,
-      "value": 4844,
-      "rank": 23,
-      "rookie": false
-     },
-     {
-      "name": "Braelon Allen",
-      "pos": "RB",
-      "team": "NYJ",
-      "age": 22.9,
-      "value": 4653,
-      "rank": 27,
-      "rookie": false
-     },
-     {
-      "name": "Kyle Monangai",
-      "pos": "RB",
-      "team": "CHI",
-      "age": 24.5,
-      "value": 4550,
-      "rank": 28,
-      "rookie": false
-     },
-     {
-      "name": "Jordan Mason",
-      "pos": "RB",
-      "team": "MIN",
-      "age": 27.6,
-      "value": 3389,
-      "rank": 46,
-      "rookie": false
-     },
-     {
-      "name": "Audric Estime",
-      "pos": "RB",
-      "team": "NOS",
-      "age": 23.3,
-      "value": 2501,
-      "rank": 62,
-      "rookie": false
-     },
-     {
-      "name": "Kaytron Allen",
-      "pos": "RB",
-      "team": "MIA",
-      "age": 23.9,
-      "value": 2232,
-      "rank": 71,
-      "rookie": true
-     },
-     {
-      "name": "Adam Randall",
-      "pos": "RB",
-      "team": "BAL",
-      "age": 22.4,
-      "value": 2211,
-      "rank": 73,
-      "rookie": true
-     },
-     {
-      "name": "Trevor Etienne",
-      "pos": "RB",
-      "team": "CAR",
-      "age": 22.4,
-      "value": 2176,
-      "rank": 75,
-      "rookie": false
-     }
-    ],
-    "wr": [
-     {
-      "name": "Malik Nabers",
-      "pos": "WR",
-      "team": "NYG",
-      "age": 23.4,
-      "value": 7393,
-      "rank": 5,
-      "rookie": false
-     },
-     {
-      "name": "Puka Nacua",
-      "pos": "WR",
-      "team": "LAR",
-      "age": 25.6,
-      "value": 7338,
-      "rank": 6,
-      "rookie": false
-     },
-     {
-      "name": "Drake London",
-      "pos": "WR",
-      "team": "ATL",
-      "age": 25.4,
-      "value": 6623,
-      "rank": 10,
-      "rookie": false
-     },
-     {
-      "name": "Tetairoa McMillan",
-      "pos": "WR",
-      "team": "CAR",
-      "age": 23.7,
-      "value": 6482,
-      "rank": 11,
-      "rookie": false
-     },
-     {
-      "name": "Garrett Wilson",
-      "pos": "WR",
-      "team": "NYJ",
-      "age": 26.4,
-      "value": 5966,
-      "rank": 20,
-      "rookie": false
-     },
-     {
-      "name": "Ted Hurst",
-      "pos": "WR",
-      "team": "TBB",
-      "age": 22.4,
-      "value": 3681,
-      "rank": 54,
-      "rookie": true
-     },
-     {
-      "name": "Malik Washington",
-      "pos": "WR",
-      "team": "MIA",
-      "age": 25.9,
-      "value": 3438,
-      "rank": 59,
-      "rookie": false
-     },
-     {
-      "name": "Wan'Dale Robinson",
-      "pos": "WR",
-      "team": "TEN",
-      "age": 25.9,
-      "value": 3415,
-      "rank": 62,
-      "rookie": false
-     },
-     {
-      "name": "Chimere Dike",
-      "pos": "WR",
-      "team": "TEN",
-      "age": 25,
-      "value": 3074,
-      "rank": 80,
-      "rookie": false
-     },
-     {
-      "name": "Jalen McMillan",
-      "pos": "WR",
-      "team": "TBB",
-      "age": 25,
-      "value": 3003,
-      "rank": 85,
-      "rookie": false
-     },
-     {
-      "name": "Treylon Burks",
-      "pos": "WR",
-      "team": "WAS",
-      "age": 26.7,
-      "value": 2495,
-      "rank": 100,
-      "rookie": false
-     },
-     {
-      "name": "Rashid Shaheed",
-      "pos": "WR",
-      "team": "SEA",
-      "age": 28.3,
-      "value": 2471,
-      "rank": 103,
-      "rookie": false
-     },
-     {
-      "name": "Tutu Atwell",
-      "pos": "WR",
-      "team": "LAR",
-      "age": 27.2,
-      "value": 1827,
-      "rank": 127,
-      "rookie": false
-     }
-    ],
-    "te": [
-     {
-      "name": "Trey McBride",
-      "pos": "TE",
-      "team": "ARI",
-      "age": 27.1,
-      "value": 7307,
-      "rank": 2,
-      "rookie": false
-     },
-     {
-      "name": "Colston Loveland",
-      "pos": "TE",
-      "team": "CHI",
-      "age": 22.7,
-      "value": 5756,
-      "rank": 3,
-      "rookie": false
-     },
-     {
-      "name": "Isaiah Likely",
-      "pos": "TE",
-      "team": "NYG",
-      "age": 26.7,
-      "value": 5467,
-      "rank": 5,
-      "rookie": false
-     },
-     {
-      "name": "Dallas Goedert",
-      "pos": "TE",
-      "team": "PHI",
-      "age": 32,
-      "value": 2832,
-      "rank": 26,
-      "rookie": false
-     },
-     {
-      "name": "Cade Otton",
-      "pos": "TE",
-      "team": "TBB",
-      "age": 27.7,
-      "value": 2408,
-      "rank": 35,
-      "rookie": false
-     }
-    ],
-    "picks": [
-     {
-      "name": "2029 1st from The Uncletaker",
-      "year": "2029",
-      "round": 1,
-      "value": 4965,
-      "from": "The Uncletaker"
-     },
-     {
-      "name": "2027 2nd from The Uncletaker",
-      "year": "2027",
-      "round": 2,
-      "value": 4563,
-      "from": "The Uncletaker"
-     },
-     {
-      "name": "2028 2nd from The Uncletaker",
-      "year": "2028",
-      "round": 2,
-      "value": 4152,
-      "from": "The Uncletaker"
-     },
-     {
-      "name": "2029 2nd from The Uncletaker",
-      "year": "2029",
-      "round": 2,
-      "value": 3873,
-      "from": "The Uncletaker"
-     },
-     {
-      "name": "2027 3rd from The Uncletaker",
-      "year": "2027",
-      "round": 3,
-      "value": 3308,
-      "from": "The Uncletaker"
-     },
-     {
-      "name": "2028 3rd from The Uncletaker",
-      "year": "2028",
-      "round": 3,
-      "value": 3030,
-      "from": "The Uncletaker"
-     },
-     {
-      "name": "2027 4th from The Uncletaker",
-      "year": "2027",
-      "round": 4,
-      "value": 2950,
-      "from": "The Uncletaker"
-     },
-     {
-      "name": "2029 3rd from The Uncletaker",
-      "year": "2029",
-      "round": 3,
-      "value": 2696,
-      "from": "The Uncletaker"
-     },
-     {
-      "name": "2028 4th from The Uncletaker",
-      "year": "2028",
-      "round": 4,
-      "value": 2666,
-      "from": "The Uncletaker"
-     },
-     {
-      "name": "2029 4th from The Uncletaker",
-      "year": "2029",
-      "round": 4,
-      "value": 2361,
-      "from": "The Uncletaker"
-     }
-    ]
-   },
-   "rid": 4,
-   "groupValues": {
-    "qb": 18972,
-    "rb": 43211,
-    "wr": 57206,
-    "te": 23770,
-    "picks": 34564
-   },
-   "counts": {
-    "qb": 5,
-    "rb": 11,
-    "wr": 13,
-    "te": 5,
-    "picks": 10
-   },
-   "best": [
-    {
-     "name": "Malik Nabers",
-     "pos": "WR",
-     "value": 7393
-    },
-    {
-     "name": "Puka Nacua",
-     "pos": "WR",
-     "value": 7338
-    },
-    {
-     "name": "Trey McBride",
-     "pos": "TE",
-     "value": 7307
-    }
-   ],
-   "team": "The Uncletaker",
-   "move": 0
+   "move": -1
   },
   {
    "rank": 3,
    "rawRank": 3,
-   "score": 95,
-   "total": 176196,
-   "adjTotal": 51330,
+   "score": 96,
+   "total": 175329,
+   "adjTotal": 51422,
    "avgAge": 26.4,
    "groups": {
     "qb": [
@@ -862,7 +862,7 @@
       "pos": "QB",
       "team": "BUF",
       "age": 30.6,
-      "value": 7676,
+      "value": 7649,
       "rank": 1,
       "rookie": false
      },
@@ -871,7 +871,7 @@
       "pos": "QB",
       "team": "DET",
       "age": 32.2,
-      "value": 4221,
+      "value": 4203,
       "rank": 16,
       "rookie": false
      },
@@ -880,7 +880,7 @@
       "pos": "QB",
       "team": "NOS",
       "age": 26.2,
-      "value": 1114,
+      "value": 1130,
       "rank": 52,
       "rookie": false
      }
@@ -891,7 +891,7 @@
       "pos": "RB",
       "team": "ATL",
       "age": 24.9,
-      "value": 9165,
+      "value": 9115,
       "rank": 2,
       "rookie": false
      },
@@ -900,8 +900,8 @@
       "pos": "RB",
       "team": "DEN",
       "age": 23.3,
-      "value": 6062,
-      "rank": 8,
+      "value": 6069,
+      "rank": 7,
       "rookie": true
      },
      {
@@ -909,7 +909,7 @@
       "pos": "RB",
       "team": "CLE",
       "age": 23.1,
-      "value": 5286,
+      "value": 5267,
       "rank": 18,
       "rookie": false
      },
@@ -918,8 +918,8 @@
       "pos": "RB",
       "team": "GBP",
       "age": 28.8,
-      "value": 4000,
-      "rank": 37,
+      "value": 4069,
+      "rank": 35,
       "rookie": false
      },
      {
@@ -927,35 +927,8 @@
       "pos": "RB",
       "team": "DEN",
       "age": 25.9,
-      "value": 3920,
+      "value": 3924,
       "rank": 39,
-      "rookie": false
-     },
-     {
-      "name": "Tyler Allgeier",
-      "pos": "RB",
-      "team": "ARI",
-      "age": 26.7,
-      "value": 3541,
-      "rank": 43,
-      "rookie": false
-     },
-     {
-      "name": "Kimani Vidal",
-      "pos": "RB",
-      "team": "LAC",
-      "age": 25.3,
-      "value": 2543,
-      "rank": 60,
-      "rookie": false
-     },
-     {
-      "name": "Emanuel Wilson",
-      "pos": "RB",
-      "team": "SEA",
-      "age": 27.6,
-      "value": 2388,
-      "rank": 63,
       "rookie": false
      },
      {
@@ -963,17 +936,35 @@
       "pos": "RB",
       "team": "TBB",
       "age": 25.1,
-      "value": 2348,
-      "rank": 64,
+      "value": 3599,
+      "rank": 42,
       "rookie": false
      },
      {
-      "name": "Sione Vaki",
+      "name": "Tyler Allgeier",
       "pos": "RB",
-      "team": "DET",
-      "age": 25.4,
-      "value": 2295,
-      "rank": 69,
+      "team": "ARI",
+      "age": 26.7,
+      "value": 3495,
+      "rank": 45,
+      "rookie": false
+     },
+     {
+      "name": "Kimani Vidal",
+      "pos": "RB",
+      "team": "LAC",
+      "age": 25.3,
+      "value": 2495,
+      "rank": 62,
+      "rookie": false
+     },
+     {
+      "name": "Emanuel Wilson",
+      "pos": "RB",
+      "team": "SEA",
+      "age": 27.6,
+      "value": 2400,
+      "rank": 64,
       "rookie": false
      },
      {
@@ -981,8 +972,8 @@
       "pos": "RB",
       "team": "CLE",
       "age": 24.5,
-      "value": 2082,
-      "rank": 79,
+      "value": 2189,
+      "rank": 73,
       "rookie": false
      },
      {
@@ -990,8 +981,8 @@
       "pos": "RB",
       "team": "ARI",
       "age": 31.6,
-      "value": 895,
-      "rank": 114,
+      "value": 890,
+      "rank": 115,
       "rookie": false
      }
     ],
@@ -1001,7 +992,7 @@
       "pos": "WR",
       "team": "MIN",
       "age": 27.5,
-      "value": 6976,
+      "value": 6941,
       "rank": 7,
       "rookie": false
      },
@@ -1010,8 +1001,8 @@
       "pos": "WR",
       "team": "CHI",
       "age": 24.5,
-      "value": 5795,
-      "rank": 21,
+      "value": 5831,
+      "rank": 22,
       "rookie": false
      },
      {
@@ -1019,7 +1010,7 @@
       "pos": "WR",
       "team": "NOS",
       "age": 22.3,
-      "value": 5659,
+      "value": 5665,
       "rank": 23,
       "rookie": true
      },
@@ -1028,8 +1019,8 @@
       "pos": "WR",
       "team": "CAR",
       "age": 25.1,
-      "value": 4754,
-      "rank": 33,
+      "value": 4813,
+      "rank": 32,
       "rookie": false
      },
      {
@@ -1037,8 +1028,8 @@
       "pos": "WR",
       "team": "BUF",
       "age": 29.7,
-      "value": 4234,
-      "rank": 38,
+      "value": 4326,
+      "rank": 37,
       "rookie": false
      },
      {
@@ -1046,7 +1037,7 @@
       "pos": "WR",
       "team": "PIT",
       "age": 23,
-      "value": 4126,
+      "value": 4105,
       "rank": 41,
       "rookie": true
      },
@@ -1055,7 +1046,7 @@
       "pos": "WR",
       "team": "JAC",
       "age": 24.2,
-      "value": 3782,
+      "value": 3786,
       "rank": 50,
       "rookie": false
      },
@@ -1064,7 +1055,7 @@
       "pos": "WR",
       "team": "MIA",
       "age": 22.5,
-      "value": 3764,
+      "value": 3742,
       "rank": 52,
       "rookie": true
      },
@@ -1073,8 +1064,8 @@
       "pos": "WR",
       "team": "SFO",
       "age": 30.9,
-      "value": 3359,
-      "rank": 64,
+      "value": 3335,
+      "rank": 63,
       "rookie": false
      },
      {
@@ -1082,8 +1073,8 @@
       "pos": "WR",
       "team": "SFO",
       "age": 26.3,
-      "value": 3327,
-      "rank": 67,
+      "value": 3316,
+      "rank": 65,
       "rookie": false
      },
      {
@@ -1091,7 +1082,7 @@
       "pos": "WR",
       "team": "BUF",
       "age": 23.6,
-      "value": 3283,
+      "value": 3262,
       "rank": 71,
       "rookie": false
      },
@@ -1100,8 +1091,8 @@
       "pos": "WR",
       "team": "WAS",
       "age": 31.2,
-      "value": 3156,
-      "rank": 77,
+      "value": 3183,
+      "rank": 75,
       "rookie": false
      },
      {
@@ -1109,7 +1100,7 @@
       "pos": "WR",
       "team": "SEA",
       "age": 24,
-      "value": 2649,
+      "value": 2625,
       "rank": 95,
       "rookie": false
      },
@@ -1118,7 +1109,7 @@
       "pos": "WR",
       "team": "CIN",
       "age": 27.2,
-      "value": 1879,
+      "value": 1866,
       "rank": 124,
       "rookie": false
      }
@@ -1129,7 +1120,7 @@
       "pos": "TE",
       "team": "IND",
       "age": 24.6,
-      "value": 5343,
+      "value": 5410,
       "rank": 6,
       "rookie": false
      },
@@ -1138,7 +1129,7 @@
       "pos": "TE",
       "team": "DET",
       "age": 25.9,
-      "value": 5082,
+      "value": 5116,
       "rank": 7,
       "rookie": false
      },
@@ -1147,7 +1138,7 @@
       "pos": "TE",
       "team": "JAC",
       "age": 26,
-      "value": 3670,
+      "value": 3642,
       "rank": 15,
       "rookie": false
      },
@@ -1156,8 +1147,8 @@
       "pos": "TE",
       "team": "HOU",
       "age": 30.4,
-      "value": 2448,
-      "rank": 34,
+      "value": 2435,
+      "rank": 35,
       "rookie": false
      }
     ],
@@ -1166,42 +1157,42 @@
       "name": "2028 1st from Los Pollos Hermanos ",
       "year": "2028",
       "round": 1,
-      "value": 5405,
+      "value": 5418,
       "from": "Los Pollos Hermanos "
      },
      {
       "name": "2028 1st from Thunder Gun Express",
       "year": "2028",
       "round": 1,
-      "value": 5405,
+      "value": 5418,
       "from": "Thunder Gun Express"
      },
      {
       "name": "2029 1st from Los Pollos Hermanos ",
       "year": "2029",
       "round": 1,
-      "value": 4965,
+      "value": 5002,
       "from": "Los Pollos Hermanos "
      },
      {
       "name": "2027 2nd from Thunder Gun Express",
       "year": "2027",
       "round": 2,
-      "value": 4563,
+      "value": 4569,
       "from": "Thunder Gun Express"
      },
      {
       "name": "2028 2nd from Los Pollos Hermanos ",
       "year": "2028",
       "round": 2,
-      "value": 4152,
+      "value": 4122,
       "from": "Los Pollos Hermanos "
      },
      {
       "name": "2029 2nd from Los Pollos Hermanos ",
       "year": "2029",
       "round": 2,
-      "value": 3873,
+      "value": 3885,
       "from": "Los Pollos Hermanos "
      },
      {
@@ -1215,7 +1206,7 @@
       "name": "2028 3rd from Los Pollos Hermanos ",
       "year": "2028",
       "round": 3,
-      "value": 3030,
+      "value": 3040,
       "from": "Los Pollos Hermanos "
      },
      {
@@ -1229,36 +1220,36 @@
       "name": "2029 3rd from Los Pollos Hermanos ",
       "year": "2029",
       "round": 3,
-      "value": 2696,
+      "value": 2688,
       "from": "Los Pollos Hermanos "
      },
      {
       "name": "2028 4th from Los Pollos Hermanos ",
       "year": "2028",
       "round": 4,
-      "value": 2666,
+      "value": 2672,
       "from": "Los Pollos Hermanos "
      },
      {
       "name": "2029 4th from Los Pollos Hermanos ",
       "year": "2029",
       "round": 4,
-      "value": 2361,
+      "value": 2364,
       "from": "Los Pollos Hermanos "
      }
     ]
    },
    "rid": 1,
    "groupValues": {
-    "qb": 13011,
-    "rb": 44525,
-    "wr": 56743,
-    "te": 16543,
-    "picks": 45374
+    "qb": 12982,
+    "rb": 43512,
+    "wr": 56796,
+    "te": 16603,
+    "picks": 45436
    },
    "counts": {
     "qb": 3,
-    "rb": 12,
+    "rb": 11,
     "wr": 14,
     "te": 4,
     "picks": 12
@@ -1267,17 +1258,17 @@
     {
      "name": "Bijan Robinson",
      "pos": "RB",
-     "value": 9165
+     "value": 9115
     },
     {
      "name": "Josh Allen",
      "pos": "QB",
-     "value": 7676
+     "value": 7649
     },
     {
      "name": "Justin Jefferson",
      "pos": "WR",
-     "value": 6976
+     "value": 6941
     }
    ],
    "team": "Los Pollos Hermanos",
@@ -1286,9 +1277,9 @@
   {
    "rank": 4,
    "rawRank": 1,
-   "score": 90,
-   "total": 177894,
-   "adjTotal": 48664,
+   "score": 91,
+   "total": 178463,
+   "adjTotal": 48990,
    "avgAge": 24.8,
    "groups": {
     "qb": [
@@ -1297,7 +1288,7 @@
       "pos": "QB",
       "team": "NEP",
       "age": 24.3,
-      "value": 5793,
+      "value": 5801,
       "rank": 5,
       "rookie": false
      },
@@ -1306,7 +1297,7 @@
       "pos": "QB",
       "team": "PHI",
       "age": 28.4,
-      "value": 4013,
+      "value": 4001,
       "rank": 17,
       "rookie": false
      },
@@ -1315,7 +1306,7 @@
       "pos": "QB",
       "team": "DEN",
       "age": 26.8,
-      "value": 3911,
+      "value": 3927,
       "rank": 19,
       "rookie": false
      },
@@ -1324,7 +1315,7 @@
       "pos": "QB",
       "team": "MIA",
       "age": 27.6,
-      "value": 2964,
+      "value": 2950,
       "rank": 28,
       "rookie": false
      },
@@ -1333,7 +1324,7 @@
       "pos": "QB",
       "team": "PHI",
       "age": 26.8,
-      "value": 2682,
+      "value": 2691,
       "rank": 31,
       "rookie": false
      },
@@ -1342,7 +1333,7 @@
       "pos": "QB",
       "team": "KCC",
       "age": 24.8,
-      "value": 1110,
+      "value": 1104,
       "rank": 53,
       "rookie": true
      }
@@ -1353,8 +1344,8 @@
       "pos": "RB",
       "team": "LVR",
       "age": 23,
-      "value": 6568,
-      "rank": 5,
+      "value": 6609,
+      "rank": 4,
       "rookie": false
      },
      {
@@ -1362,8 +1353,8 @@
       "pos": "RB",
       "team": "LAC",
       "age": 23.8,
-      "value": 5621,
-      "rank": 15,
+      "value": 5712,
+      "rank": 13,
       "rookie": false
      },
      {
@@ -1371,7 +1362,7 @@
       "pos": "RB",
       "team": "LVR",
       "age": 23.4,
-      "value": 3869,
+      "value": 3814,
       "rank": 40,
       "rookie": true
      },
@@ -1380,8 +1371,8 @@
       "pos": "RB",
       "team": "MIA",
       "age": 23.7,
-      "value": 2533,
-      "rank": 61,
+      "value": 2527,
+      "rank": 60,
       "rookie": false
      },
      {
@@ -1389,7 +1380,7 @@
       "pos": "RB",
       "team": "PHI",
       "age": 24.3,
-      "value": 2298,
+      "value": 2302,
       "rank": 68,
       "rookie": false
      },
@@ -1398,8 +1389,8 @@
       "pos": "RB",
       "team": "DAL",
       "age": 24.5,
-      "value": 2154,
-      "rank": 77,
+      "value": 2171,
+      "rank": 76,
       "rookie": false
      },
      {
@@ -1407,7 +1398,7 @@
       "pos": "RB",
       "team": "CHI",
       "age": 25.9,
-      "value": 1971,
+      "value": 1956,
       "rank": 84,
       "rookie": false
      },
@@ -1425,7 +1416,7 @@
       "pos": "RB",
       "team": "PIT",
       "age": 23.5,
-      "value": 1603,
+      "value": 1605,
       "rank": 92,
       "rookie": true
      }
@@ -1436,7 +1427,7 @@
       "pos": "WR",
       "team": "CHI",
       "age": 23,
-      "value": 6333,
+      "value": 6340,
       "rank": 14,
       "rookie": false
      },
@@ -1445,7 +1436,7 @@
       "pos": "WR",
       "team": "WAS",
       "age": 22.4,
-      "value": 4813,
+      "value": 4868,
       "rank": 31,
       "rookie": true
      },
@@ -1454,7 +1445,7 @@
       "pos": "WR",
       "team": "ARI",
       "age": 26.8,
-      "value": 4627,
+      "value": 4673,
       "rank": 35,
       "rookie": false
      },
@@ -1463,8 +1454,8 @@
       "pos": "WR",
       "team": "DEN",
       "age": 24,
-      "value": 3885,
-      "rank": 46,
+      "value": 4063,
+      "rank": 42,
       "rookie": false
      },
      {
@@ -1472,8 +1463,8 @@
       "pos": "WR",
       "team": "LVR",
       "age": 25.8,
-      "value": 3463,
-      "rank": 57,
+      "value": 3464,
+      "rank": 56,
       "rookie": false
      },
      {
@@ -1481,26 +1472,26 @@
       "pos": "WR",
       "team": "GBP",
       "age": 26.6,
-      "value": 3289,
-      "rank": 70,
+      "value": 3302,
+      "rank": 69,
       "rookie": false
+     },
+     {
+      "name": "Harrison Wallace",
+      "pos": "WR",
+      "team": "ARI",
+      "age": 23.6,
+      "value": 3234,
+      "rank": 72,
+      "rookie": true
      },
      {
       "name": "Travis Hunter",
       "pos": "WR",
       "team": "JAC",
       "age": 23.6,
-      "value": 3248,
-      "rank": 72,
-      "rookie": false
-     },
-     {
-      "name": "Ryan Flournoy",
-      "pos": "WR",
-      "team": "DAL",
-      "age": 27.1,
-      "value": 3211,
-      "rank": 73,
+      "value": 3210,
+      "rank": 74,
       "rookie": false
      },
      {
@@ -1508,26 +1499,26 @@
       "pos": "WR",
       "team": "KCC",
       "age": 23.8,
-      "value": 3176,
-      "rank": 74,
+      "value": 3166,
+      "rank": 76,
       "rookie": true
      },
      {
-      "name": "Harrison Wallace",
+      "name": "Ryan Flournoy",
       "pos": "WR",
-      "team": "ARI",
-      "age": 23.6,
-      "value": 3158,
-      "rank": 76,
-      "rookie": true
+      "team": "DAL",
+      "age": 27.1,
+      "value": 3146,
+      "rank": 77,
+      "rookie": false
      },
      {
       "name": "Troy Franklin",
       "pos": "WR",
       "team": "DEN",
       "age": 23.8,
-      "value": 2485,
-      "rank": 101,
+      "value": 2526,
+      "rank": 99,
       "rookie": false
      },
      {
@@ -1535,7 +1526,7 @@
       "pos": "WR",
       "team": "BAL",
       "age": 27,
-      "value": 2455,
+      "value": 2413,
       "rank": 106,
       "rookie": false
      }
@@ -1546,7 +1537,7 @@
       "pos": "TE",
       "team": "LVR",
       "age": 24,
-      "value": 7973,
+      "value": 8008,
       "rank": 1,
       "rookie": false
      },
@@ -1555,7 +1546,7 @@
       "pos": "TE",
       "team": "LAR",
       "age": 23.8,
-      "value": 3679,
+      "value": 3757,
       "rank": 14,
       "rookie": false
      },
@@ -1564,8 +1555,8 @@
       "pos": "TE",
       "team": "NYJ",
       "age": 22.6,
-      "value": 3165,
-      "rank": 22,
+      "value": 3184,
+      "rank": 21,
       "rookie": false
      },
      {
@@ -1573,8 +1564,8 @@
       "pos": "TE",
       "team": "TEN",
       "age": 24.3,
-      "value": 2710,
-      "rank": 30,
+      "value": 2746,
+      "rank": 28,
       "rookie": false
      },
      {
@@ -1582,7 +1573,7 @@
       "pos": "TE",
       "team": "CHI",
       "age": 23.3,
-      "value": 1855,
+      "value": 1893,
       "rank": 46,
       "rookie": true
      },
@@ -1591,8 +1582,8 @@
       "pos": "TE",
       "team": "CIN",
       "age": 26.2,
-      "value": 1417,
-      "rank": 64,
+      "value": 1426,
+      "rank": 65,
       "rookie": false
      }
     ],
@@ -1601,77 +1592,77 @@
       "name": "2027 1st from Thunder Gun Express",
       "year": "2027",
       "round": 1,
-      "value": 5915,
+      "value": 5906,
       "from": "Thunder Gun Express"
      },
      {
       "name": "2027 1st from Los Pollos Hermanos ",
       "year": "2027",
       "round": 1,
-      "value": 5915,
+      "value": 5906,
       "from": "Los Pollos Hermanos "
      },
      {
       "name": "2027 1st from Jimmy Marino",
       "year": "2027",
       "round": 1,
-      "value": 5915,
+      "value": 5906,
       "from": "Jimmy Marino"
      },
      {
       "name": "2027 1st from Brendawg21",
       "year": "2027",
       "round": 1,
-      "value": 5915,
+      "value": 5906,
       "from": "Brendawg21"
      },
      {
       "name": "2029 1st from Thunder Gun Express",
       "year": "2029",
       "round": 1,
-      "value": 4965,
+      "value": 5002,
       "from": "Thunder Gun Express"
      },
      {
       "name": "2027 2nd from Los Pollos Hermanos ",
       "year": "2027",
       "round": 2,
-      "value": 4563,
+      "value": 4569,
       "from": "Los Pollos Hermanos "
      },
      {
       "name": "2027 2nd from Jimmy Marino",
       "year": "2027",
       "round": 2,
-      "value": 4563,
+      "value": 4569,
       "from": "Jimmy Marino"
      },
      {
       "name": "2027 2nd from Kenzos",
       "year": "2027",
       "round": 2,
-      "value": 4563,
+      "value": 4569,
       "from": "Kenzos"
      },
      {
       "name": "2028 2nd from Thunder Gun Express",
       "year": "2028",
       "round": 2,
-      "value": 4152,
+      "value": 4122,
       "from": "Thunder Gun Express"
      },
      {
       "name": "2029 2nd from Thunder Gun Express",
       "year": "2029",
       "round": 2,
-      "value": 3873,
+      "value": 3885,
       "from": "Thunder Gun Express"
      },
      {
       "name": "2028 3rd from Thunder Gun Express",
       "year": "2028",
       "round": 3,
-      "value": 3030,
+      "value": 3040,
       "from": "Thunder Gun Express"
      },
      {
@@ -1685,32 +1676,32 @@
       "name": "2029 3rd from Thunder Gun Express",
       "year": "2029",
       "round": 3,
-      "value": 2696,
+      "value": 2688,
       "from": "Thunder Gun Express"
      },
      {
       "name": "2028 4th from Thunder Gun Express",
       "year": "2028",
       "round": 4,
-      "value": 2666,
+      "value": 2672,
       "from": "Thunder Gun Express"
      },
      {
       "name": "2029 4th from Thunder Gun Express",
       "year": "2029",
       "round": 4,
-      "value": 2361,
+      "value": 2364,
       "from": "Thunder Gun Express"
      }
     ]
    },
    "rid": 2,
    "groupValues": {
-    "qb": 20473,
-    "rb": 28437,
-    "wr": 44143,
-    "te": 20799,
-    "picks": 64042
+    "qb": 20474,
+    "rb": 28516,
+    "wr": 44405,
+    "te": 21014,
+    "picks": 64054
    },
    "counts": {
     "qb": 6,
@@ -1723,17 +1714,17 @@
     {
      "name": "Brock Bowers",
      "pos": "TE",
-     "value": 7973
+     "value": 8008
     },
     {
      "name": "Ashton Jeanty",
      "pos": "RB",
-     "value": 6568
+     "value": 6609
     },
     {
      "name": "Luther Burden",
      "pos": "WR",
-     "value": 6333
+     "value": 6340
     }
    ],
    "team": "Thunder Gun Express",
@@ -1742,9 +1733,9 @@
   {
    "rank": 5,
    "rawRank": 5,
-   "score": 85,
-   "total": 166967,
-   "adjTotal": 46110,
+   "score": 86,
+   "total": 166659,
+   "adjTotal": 45992,
    "avgAge": 26.8,
    "groups": {
     "qb": [
@@ -1753,7 +1744,7 @@
       "pos": "QB",
       "team": "SFO",
       "age": 27,
-      "value": 5869,
+      "value": 5908,
       "rank": 4,
       "rookie": false
      },
@@ -1762,7 +1753,7 @@
       "pos": "QB",
       "team": "JAC",
       "age": 27.2,
-      "value": 5512,
+      "value": 5493,
       "rank": 6,
       "rookie": false
      },
@@ -1771,8 +1762,8 @@
       "pos": "QB",
       "team": "ATL",
       "age": 26.6,
-      "value": 3104,
-      "rank": 26,
+      "value": 3080,
+      "rank": 27,
       "rookie": false
      },
      {
@@ -1780,7 +1771,7 @@
       "pos": "QB",
       "team": "CLE",
       "age": 24.8,
-      "value": 2692,
+      "value": 2735,
       "rank": 30,
       "rookie": false
      },
@@ -1789,7 +1780,7 @@
       "pos": "QB",
       "team": "JAC",
       "age": 23.6,
-      "value": 1218,
+      "value": 1206,
       "rank": 51,
       "rookie": false
      }
@@ -1800,8 +1791,8 @@
       "pos": "RB",
       "team": "MIA",
       "age": 25.2,
-      "value": 6008,
-      "rank": 9,
+      "value": 6063,
+      "rank": 8,
       "rookie": false
      },
      {
@@ -1809,8 +1800,8 @@
       "pos": "RB",
       "team": "CHI",
       "age": 27.9,
-      "value": 5285,
-      "rank": 19,
+      "value": 5309,
+      "rank": 17,
       "rookie": false
      },
      {
@@ -1818,8 +1809,8 @@
       "pos": "RB",
       "team": "NOS",
       "age": 27.9,
-      "value": 4001,
-      "rank": 36,
+      "value": 3975,
+      "rank": 37,
       "rookie": false
      },
      {
@@ -1827,8 +1818,8 @@
       "pos": "RB",
       "team": "HOU",
       "age": 26,
-      "value": 3678,
-      "rank": 42,
+      "value": 3515,
+      "rank": 43,
       "rookie": false
      },
      {
@@ -1836,8 +1827,8 @@
       "pos": "RB",
       "team": "IND",
       "age": 25.1,
-      "value": 3508,
-      "rank": 44,
+      "value": 3459,
+      "rank": 46,
       "rookie": true
      },
      {
@@ -1845,8 +1836,8 @@
       "pos": "RB",
       "team": "TBB",
       "age": 27.8,
-      "value": 2977,
-      "rank": 51,
+      "value": 3010,
+      "rank": 52,
       "rookie": false
      },
      {
@@ -1854,8 +1845,8 @@
       "pos": "RB",
       "team": "BAL",
       "age": 29.1,
-      "value": 2660,
-      "rank": 58,
+      "value": 2652,
+      "rank": 59,
       "rookie": false
      },
      {
@@ -1863,8 +1854,8 @@
       "pos": "RB",
       "team": "JAC",
       "age": 28,
-      "value": 2337,
-      "rank": 66,
+      "value": 2377,
+      "rank": 65,
       "rookie": false
      },
      {
@@ -1872,8 +1863,8 @@
       "pos": "RB",
       "team": "IND",
       "age": 23.3,
-      "value": 2047,
-      "rank": 80,
+      "value": 2030,
+      "rank": 81,
       "rookie": false
      }
     ],
@@ -1892,7 +1883,7 @@
       "pos": "WR",
       "team": "TBB",
       "age": 24.2,
-      "value": 5405,
+      "value": 5409,
       "rank": 26,
       "rookie": false
      },
@@ -1901,7 +1892,7 @@
       "pos": "WR",
       "team": "CLE",
       "age": 23,
-      "value": 5388,
+      "value": 5401,
       "rank": 27,
       "rookie": true
      },
@@ -1910,8 +1901,8 @@
       "pos": "WR",
       "team": "KCC",
       "age": 26.6,
-      "value": 4799,
-      "rank": 32,
+      "value": 4759,
+      "rank": 33,
       "rookie": false
      },
      {
@@ -1919,8 +1910,8 @@
       "pos": "WR",
       "team": "DEN",
       "age": 28,
-      "value": 4011,
-      "rank": 42,
+      "value": 3958,
+      "rank": 44,
       "rookie": false
      },
      {
@@ -1928,8 +1919,8 @@
       "pos": "WR",
       "team": "IND",
       "age": 26.6,
-      "value": 3926,
-      "rank": 45,
+      "value": 3905,
+      "rank": 46,
       "rookie": false
      },
      {
@@ -1937,8 +1928,8 @@
       "pos": "WR",
       "team": "BAL",
       "age": 22.4,
-      "value": 3838,
-      "rank": 48,
+      "value": 3857,
+      "rank": 47,
       "rookie": true
      },
      {
@@ -1946,7 +1937,7 @@
       "pos": "WR",
       "team": "KCC",
       "age": 23.6,
-      "value": 3431,
+      "value": 3419,
       "rank": 60,
       "rookie": false
      },
@@ -1955,8 +1946,8 @@
       "pos": "WR",
       "team": "DET",
       "age": 24.8,
-      "value": 3160,
-      "rank": 75,
+      "value": 3140,
+      "rank": 78,
       "rookie": false
      },
      {
@@ -1964,7 +1955,7 @@
       "pos": "WR",
       "team": "LAR",
       "age": 24.1,
-      "value": 2976,
+      "value": 2962,
       "rank": 87,
       "rookie": false
      },
@@ -1973,8 +1964,8 @@
       "pos": "WR",
       "team": "DEN",
       "age": 31.2,
-      "value": 2459,
-      "rank": 105,
+      "value": 2463,
+      "rank": 103,
       "rookie": false
      },
      {
@@ -1982,8 +1973,8 @@
       "pos": "WR",
       "team": "PHI",
       "age": 25.1,
-      "value": 2427,
-      "rank": 108,
+      "value": 2383,
+      "rank": 110,
       "rookie": false
      },
      {
@@ -1991,7 +1982,7 @@
       "pos": "WR",
       "team": "NEP",
       "age": 33.2,
-      "value": 1750,
+      "value": 1736,
       "rank": 134,
       "rookie": false
      },
@@ -2000,8 +1991,8 @@
       "pos": "WR",
       "team": "SFO",
       "age": 32.2,
-      "value": 1231,
-      "rank": 164,
+      "value": 1240,
+      "rank": 163,
       "rookie": false
      },
      {
@@ -2009,7 +2000,7 @@
       "pos": "WR",
       "team": "NYG",
       "age": 27.7,
-      "value": 1119,
+      "value": 1101,
       "rank": 167,
       "rookie": false
      }
@@ -2020,7 +2011,7 @@
       "pos": "TE",
       "team": "SFO",
       "age": 33.2,
-      "value": 4855,
+      "value": 4825,
       "rank": 8,
       "rookie": false
      },
@@ -2029,8 +2020,8 @@
       "pos": "TE",
       "team": "PHI",
       "age": 23.7,
-      "value": 3426,
-      "rank": 18,
+      "value": 3450,
+      "rank": 17,
       "rookie": true
      },
      {
@@ -2038,8 +2029,8 @@
       "pos": "TE",
       "team": "CIN",
       "age": 31.2,
-      "value": 2615,
-      "rank": 31,
+      "value": 2574,
+      "rank": 32,
       "rookie": false
      },
      {
@@ -2047,8 +2038,8 @@
       "pos": "TE",
       "team": "BUF",
       "age": 30.1,
-      "value": 1764,
-      "rank": 49,
+      "value": 1736,
+      "rank": 50,
       "rookie": false
      },
      {
@@ -2056,7 +2047,7 @@
       "pos": "TE",
       "team": "SFO",
       "age": 27.4,
-      "value": 1608,
+      "value": 1606,
       "rank": 54,
       "rookie": false
      }
@@ -2066,42 +2057,42 @@
       "name": "2027 1st from IR Specialist ",
       "year": "2027",
       "round": 1,
-      "value": 5915,
+      "value": 5906,
       "from": "IR Specialist "
      },
      {
       "name": "2028 1st from IR Specialist ",
       "year": "2028",
       "round": 1,
-      "value": 5405,
+      "value": 5418,
       "from": "IR Specialist "
      },
      {
       "name": "2029 1st from IR Specialist ",
       "year": "2029",
       "round": 1,
-      "value": 4965,
+      "value": 5002,
       "from": "IR Specialist "
      },
      {
       "name": "2027 2nd from IR Specialist ",
       "year": "2027",
       "round": 2,
-      "value": 4563,
+      "value": 4569,
       "from": "IR Specialist "
      },
      {
       "name": "2028 2nd from IR Specialist ",
       "year": "2028",
       "round": 2,
-      "value": 4152,
+      "value": 4122,
       "from": "IR Specialist "
      },
      {
       "name": "2029 2nd from IR Specialist ",
       "year": "2029",
       "round": 2,
-      "value": 3873,
+      "value": 3885,
       "from": "IR Specialist "
      },
      {
@@ -2115,7 +2106,7 @@
       "name": "2028 3rd from IR Specialist ",
       "year": "2028",
       "round": 3,
-      "value": 3030,
+      "value": 3040,
       "from": "IR Specialist "
      },
      {
@@ -2129,32 +2120,32 @@
       "name": "2029 3rd from IR Specialist ",
       "year": "2029",
       "round": 3,
-      "value": 2696,
+      "value": 2688,
       "from": "IR Specialist "
      },
      {
       "name": "2028 4th from IR Specialist ",
       "year": "2028",
       "round": 4,
-      "value": 2666,
+      "value": 2672,
       "from": "IR Specialist "
      },
      {
       "name": "2029 4th from IR Specialist ",
       "year": "2029",
       "round": 4,
-      "value": 2361,
+      "value": 2364,
       "from": "IR Specialist "
      }
     ]
    },
    "rid": 7,
    "groupValues": {
-    "qb": 18395,
-    "rb": 32501,
-    "wr": 55919,
-    "te": 14268,
-    "picks": 45884
+    "qb": 18422,
+    "rb": 32390,
+    "wr": 55732,
+    "te": 14191,
+    "picks": 45924
    },
    "counts": {
     "qb": 5,
@@ -2172,12 +2163,12 @@
     {
      "name": "De'Von Achane",
      "pos": "RB",
-     "value": 6008
+     "value": 6063
     },
     {
      "name": "Brock Purdy",
      "pos": "QB",
-     "value": 5869
+     "value": 5908
     }
    ],
    "team": "IR Specialist",
@@ -2186,9 +2177,9 @@
   {
    "rank": 6,
    "rawRank": 6,
-   "score": 77,
-   "total": 161252,
-   "adjTotal": 41887,
+   "score": 78,
+   "total": 161342,
+   "adjTotal": 42044,
    "avgAge": 27.7,
    "groups": {
     "qb": [
@@ -2197,7 +2188,7 @@
       "pos": "QB",
       "team": "HOU",
       "age": 25.2,
-      "value": 4770,
+      "value": 4796,
       "rank": 11,
       "rookie": false
      },
@@ -2206,7 +2197,7 @@
       "pos": "QB",
       "team": "DAL",
       "age": 33.4,
-      "value": 4419,
+      "value": 4421,
       "rank": 14,
       "rookie": false
      },
@@ -2215,28 +2206,28 @@
       "pos": "QB",
       "team": "ATL",
       "age": 29.6,
-      "value": 1443,
-      "rank": 44,
+      "value": 1428,
+      "rank": 45,
       "rookie": false
      }
     ],
     "rb": [
      {
-      "name": "Christian McCaffrey",
-      "pos": "RB",
-      "team": "SFO",
-      "age": 30.5,
-      "value": 5852,
-      "rank": 12,
-      "rookie": false
-     },
-     {
       "name": "Chuba Hubbard",
       "pos": "RB",
       "team": "CAR",
       "age": 27.5,
-      "value": 5846,
-      "rank": 13,
+      "value": 5958,
+      "rank": 11,
+      "rookie": false
+     },
+     {
+      "name": "Christian McCaffrey",
+      "pos": "RB",
+      "team": "SFO",
+      "age": 30.5,
+      "value": 5902,
+      "rank": 12,
       "rookie": false
      },
      {
@@ -2244,8 +2235,8 @@
       "pos": "RB",
       "team": "KCC",
       "age": 23.2,
-      "value": 5284,
-      "rank": 20,
+      "value": 5253,
+      "rank": 19,
       "rookie": true
      },
      {
@@ -2253,7 +2244,7 @@
       "pos": "RB",
       "team": "NYG",
       "age": 24.8,
-      "value": 4829,
+      "value": 4841,
       "rank": 24,
       "rookie": false
      },
@@ -2262,8 +2253,8 @@
       "pos": "RB",
       "team": "TEN",
       "age": 29.6,
-      "value": 4205,
-      "rank": 32,
+      "value": 4233,
+      "rank": 31,
       "rookie": false
      },
      {
@@ -2271,7 +2262,7 @@
       "pos": "RB",
       "team": "BAL",
       "age": 32.9,
-      "value": 4202,
+      "value": 4166,
       "rank": 33,
       "rookie": false
      },
@@ -2280,8 +2271,8 @@
       "pos": "RB",
       "team": "TEN",
       "age": 25.5,
-      "value": 2826,
-      "rank": 56,
+      "value": 2809,
+      "rank": 58,
       "rookie": false
      },
      {
@@ -2289,8 +2280,8 @@
       "pos": "RB",
       "team": "ARI",
       "age": 25.7,
-      "value": 2093,
-      "rank": 78,
+      "value": 2060,
+      "rank": 79,
       "rookie": false
      },
      {
@@ -2298,7 +2289,7 @@
       "pos": "RB",
       "team": "JAC",
       "age": 22.4,
-      "value": 1924,
+      "value": 1932,
       "rank": 85,
       "rookie": false
      }
@@ -2309,7 +2300,7 @@
       "pos": "WR",
       "team": "NOS",
       "age": 26.5,
-      "value": 6268,
+      "value": 6317,
       "rank": 15,
       "rookie": false
      },
@@ -2318,7 +2309,7 @@
       "pos": "WR",
       "team": "CIN",
       "age": 27.9,
-      "value": 6052,
+      "value": 6027,
       "rank": 18,
       "rookie": false
      },
@@ -2327,7 +2318,7 @@
       "pos": "WR",
       "team": "LAC",
       "age": 25.1,
-      "value": 5204,
+      "value": 5252,
       "rank": 28,
       "rookie": false
      },
@@ -2336,17 +2327,8 @@
       "pos": "WR",
       "team": "NYJ",
       "age": 23,
-      "value": 5109,
+      "value": 5155,
       "rank": 30,
-      "rookie": true
-     },
-     {
-      "name": "De'Zhaun Stribling",
-      "pos": "WR",
-      "team": "SFO",
-      "age": 24,
-      "value": 4143,
-      "rank": 39,
       "rookie": true
      },
      {
@@ -2354,17 +2336,26 @@
       "pos": "WR",
       "team": "MIN",
       "age": 24.9,
-      "value": 4129,
-      "rank": 40,
+      "value": 4243,
+      "rank": 38,
       "rookie": false
+     },
+     {
+      "name": "De'Zhaun Stribling",
+      "pos": "WR",
+      "team": "SFO",
+      "age": 24,
+      "value": 4113,
+      "rank": 40,
+      "rookie": true
      },
      {
       "name": "Mike Evans",
       "pos": "WR",
       "team": "SFO",
       "age": 33.3,
-      "value": 3997,
-      "rank": 43,
+      "value": 3922,
+      "rank": 45,
       "rookie": false
      },
      {
@@ -2372,7 +2363,7 @@
       "pos": "WR",
       "team": "JAC",
       "age": 30.1,
-      "value": 3453,
+      "value": 3425,
       "rank": 58,
       "rookie": false
      },
@@ -2381,8 +2372,8 @@
       "pos": "WR",
       "team": "PIT",
       "age": 25.5,
-      "value": 3038,
-      "rank": 82,
+      "value": 3030,
+      "rank": 84,
       "rookie": false
      },
      {
@@ -2390,7 +2381,7 @@
       "pos": "WR",
       "team": "CAR",
       "age": 23.1,
-      "value": 2650,
+      "value": 2660,
       "rank": 94,
       "rookie": true
      },
@@ -2399,7 +2390,7 @@
       "pos": "WR",
       "team": "NEP",
       "age": 24.1,
-      "value": 2584,
+      "value": 2586,
       "rank": 96,
       "rookie": false
      },
@@ -2417,8 +2408,8 @@
       "pos": "WR",
       "team": "WAS",
       "age": 25.7,
-      "value": 1713,
-      "rank": 135,
+      "value": 1680,
+      "rank": 136,
       "rookie": false
      },
      {
@@ -2426,7 +2417,7 @@
       "pos": "WR",
       "team": "SFO",
       "age": 30.1,
-      "value": 1342,
+      "value": 1327,
       "rank": 156,
       "rookie": false
      }
@@ -2437,8 +2428,8 @@
       "pos": "TE",
       "team": "BAL",
       "age": 31.3,
-      "value": 2577,
-      "rank": 32,
+      "value": 2534,
+      "rank": 33,
       "rookie": false
      },
      {
@@ -2446,8 +2437,8 @@
       "pos": "TE",
       "team": "LAR",
       "age": 34,
-      "value": 2147,
-      "rank": 40,
+      "value": 2089,
+      "rank": 42,
       "rookie": false
      },
      {
@@ -2455,7 +2446,7 @@
       "pos": "TE",
       "team": "LAC",
       "age": 30.4,
-      "value": 1697,
+      "value": 1728,
       "rank": 51,
       "rookie": false
      },
@@ -2464,7 +2455,7 @@
       "pos": "TE",
       "team": "CAR",
       "age": 23.7,
-      "value": 1669,
+      "value": 1673,
       "rank": 52,
       "rookie": false
      },
@@ -2473,7 +2464,7 @@
       "pos": "TE",
       "team": "DEN",
       "age": 32.3,
-      "value": 1662,
+      "value": 1641,
       "rank": 53,
       "rookie": false
      }
@@ -2483,56 +2474,56 @@
       "name": "2027 1st from Shadynasty",
       "year": "2027",
       "round": 1,
-      "value": 5915,
+      "value": 5906,
       "from": "Shadynasty"
      },
      {
       "name": "2028 1st from Shadynasty",
       "year": "2028",
       "round": 1,
-      "value": 5405,
+      "value": 5418,
       "from": "Shadynasty"
      },
      {
       "name": "2029 1st from Shadynasty",
       "year": "2029",
       "round": 1,
-      "value": 4965,
+      "value": 5002,
       "from": "Shadynasty"
      },
      {
       "name": "2027 2nd from Shadynasty",
       "year": "2027",
       "round": 2,
-      "value": 4563,
+      "value": 4569,
       "from": "Shadynasty"
      },
      {
       "name": "2027 2nd from Los Muertos ",
       "year": "2027",
       "round": 2,
-      "value": 4563,
+      "value": 4569,
       "from": "Los Muertos "
      },
      {
       "name": "2028 2nd from Shadynasty",
       "year": "2028",
       "round": 2,
-      "value": 4152,
+      "value": 4122,
       "from": "Shadynasty"
      },
      {
       "name": "2028 2nd from Los Muertos ",
       "year": "2028",
       "round": 2,
-      "value": 4152,
+      "value": 4122,
       "from": "Los Muertos "
      },
      {
       "name": "2029 2nd from Shadynasty",
       "year": "2029",
       "round": 2,
-      "value": 3873,
+      "value": 3885,
       "from": "Shadynasty"
      },
      {
@@ -2546,39 +2537,39 @@
       "name": "2028 3rd from Shadynasty",
       "year": "2028",
       "round": 3,
-      "value": 3030,
+      "value": 3040,
       "from": "Shadynasty"
      },
      {
       "name": "2029 3rd from Shadynasty",
       "year": "2029",
       "round": 3,
-      "value": 2696,
+      "value": 2688,
       "from": "Shadynasty"
      },
      {
       "name": "2028 4th from Shadynasty",
       "year": "2028",
       "round": 4,
-      "value": 2666,
+      "value": 2672,
       "from": "Shadynasty"
      },
      {
       "name": "2029 4th from Shadynasty",
       "year": "2029",
       "round": 4,
-      "value": 2361,
+      "value": 2364,
       "from": "Shadynasty"
      }
     ]
    },
    "rid": 8,
    "groupValues": {
-    "qb": 10632,
-    "rb": 37061,
-    "wr": 52158,
-    "te": 9752,
-    "picks": 51649
+    "qb": 10645,
+    "rb": 37154,
+    "wr": 52213,
+    "te": 9665,
+    "picks": 51665
    },
    "counts": {
     "qb": 3,
@@ -2591,17 +2582,17 @@
     {
      "name": "Chris Olave",
      "pos": "WR",
-     "value": 6268
+     "value": 6317
     },
     {
      "name": "Tee Higgins",
      "pos": "WR",
-     "value": 6052
+     "value": 6027
     },
     {
-     "name": "Christian McCaffrey",
+     "name": "Chuba Hubbard",
      "pos": "RB",
-     "value": 5852
+     "value": 5958
     }
    ],
    "team": "Shadynasty",
@@ -2610,10 +2601,10 @@
   {
    "rank": 7,
    "rawRank": 8,
-   "score": 74,
-   "total": 144858,
-   "adjTotal": 40110,
-   "avgAge": 28.6,
+   "score": 75,
+   "total": 145347,
+   "adjTotal": 40194,
+   "avgAge": 28.4,
    "groups": {
     "qb": [
      {
@@ -2621,7 +2612,7 @@
       "pos": "QB",
       "team": "GBP",
       "age": 28.1,
-      "value": 5111,
+      "value": 5134,
       "rank": 10,
       "rookie": false
      },
@@ -2630,7 +2621,7 @@
       "pos": "QB",
       "team": "LAR",
       "age": 38.8,
-      "value": 3374,
+      "value": 3356,
       "rank": 23,
       "rookie": false
      },
@@ -2639,7 +2630,7 @@
       "pos": "QB",
       "team": "TBB",
       "age": 31.7,
-      "value": 3324,
+      "value": 3315,
       "rank": 25,
       "rookie": false
      },
@@ -2648,7 +2639,7 @@
       "pos": "QB",
       "team": "ARI",
       "age": 30.6,
-      "value": 504,
+      "value": 505,
       "rank": 70,
       "rookie": false
      }
@@ -2659,8 +2650,8 @@
       "pos": "RB",
       "team": "BUF",
       "age": 27.2,
-      "value": 6539,
-      "rank": 6,
+      "value": 6605,
+      "rank": 5,
       "rookie": false
      },
      {
@@ -2668,7 +2659,7 @@
       "pos": "RB",
       "team": "IND",
       "age": 27.9,
-      "value": 6007,
+      "value": 5997,
       "rank": 10,
       "rookie": false
      },
@@ -2677,7 +2668,7 @@
       "pos": "RB",
       "team": "WAS",
       "age": 25.7,
-      "value": 3940,
+      "value": 3954,
       "rank": 38,
       "rookie": false
      },
@@ -2686,7 +2677,7 @@
       "pos": "RB",
       "team": "ATL",
       "age": 27.7,
-      "value": 2854,
+      "value": 2863,
       "rank": 55,
       "rookie": false
      },
@@ -2695,8 +2686,8 @@
       "pos": "RB",
       "team": "NOS",
       "age": 31.4,
-      "value": 2173,
-      "rank": 76,
+      "value": 2123,
+      "rank": 78,
       "rookie": false
      },
      {
@@ -2704,8 +2695,8 @@
       "pos": "RB",
       "team": "BUF",
       "age": 29.2,
-      "value": 1742,
-      "rank": 88,
+      "value": 1748,
+      "rank": 89,
       "rookie": false
      },
      {
@@ -2713,17 +2704,17 @@
       "pos": "RB",
       "team": "CHI",
       "age": 26.8,
-      "value": 1145,
+      "value": 1144,
       "rank": 108,
       "rookie": false
      },
      {
-      "name": "Joe Mixon",
+      "name": "Josh Williams",
       "pos": "RB",
-      "team": "SEA",
-      "age": 30.4,
-      "value": 249,
-      "rank": 199,
+      "team": "TBB",
+      "age": 25.5,
+      "value": 869,
+      "rank": 117,
       "rookie": false
      }
     ],
@@ -2733,7 +2724,7 @@
       "pos": "WR",
       "team": "DET",
       "age": 27.1,
-      "value": 7847,
+      "value": 7855,
       "rank": 3,
       "rookie": false
      },
@@ -2742,7 +2733,7 @@
       "pos": "WR",
       "team": "DAL",
       "age": 27.7,
-      "value": 7661,
+      "value": 7614,
       "rank": 4,
       "rookie": false
      },
@@ -2751,7 +2742,7 @@
       "pos": "WR",
       "team": "JAC",
       "age": 24.7,
-      "value": 6465,
+      "value": 6457,
       "rank": 12,
       "rookie": false
      },
@@ -2760,7 +2751,7 @@
       "pos": "WR",
       "team": "BAL",
       "age": 26.3,
-      "value": 6418,
+      "value": 6444,
       "rank": 13,
       "rookie": false
      },
@@ -2769,7 +2760,7 @@
       "pos": "WR",
       "team": "MIA",
       "age": 23.3,
-      "value": 4492,
+      "value": 4580,
       "rank": 36,
       "rookie": true
      },
@@ -2778,7 +2769,7 @@
       "pos": "WR",
       "team": "NYJ",
       "age": 24.2,
-      "value": 3836,
+      "value": 3789,
       "rank": 49,
       "rookie": false
      },
@@ -2787,8 +2778,8 @@
       "pos": "WR",
       "team": "WAS",
       "age": 33,
-      "value": 3349,
-      "rank": 66,
+      "value": 3306,
+      "rank": 67,
       "rookie": false
      },
      {
@@ -2796,8 +2787,8 @@
       "pos": "WR",
       "team": "BAL",
       "age": 23.6,
-      "value": 2564,
-      "rank": 98,
+      "value": 2557,
+      "rank": 97,
       "rookie": true
      },
      {
@@ -2805,8 +2796,8 @@
       "pos": "WR",
       "team": "CHI",
       "age": 32.4,
-      "value": 1758,
-      "rank": 133,
+      "value": 1750,
+      "rank": 132,
       "rookie": false
      },
      {
@@ -2814,7 +2805,7 @@
       "pos": "WR",
       "team": "TEN",
       "age": 32,
-      "value": 1011,
+      "value": 968,
       "rank": 172,
       "rookie": false
      },
@@ -2823,8 +2814,8 @@
       "pos": "WR",
       "team": "FA",
       "age": 32.8,
-      "value": 934,
-      "rank": 174,
+      "value": 876,
+      "rank": 175,
       "rookie": false
      }
     ],
@@ -2834,8 +2825,8 @@
       "pos": "TE",
       "team": "LVR",
       "age": 25.4,
-      "value": 3465,
-      "rank": 17,
+      "value": 3426,
+      "rank": 18,
       "rookie": false
      },
      {
@@ -2843,7 +2834,7 @@
       "pos": "TE",
       "team": "KCC",
       "age": 37.2,
-      "value": 3326,
+      "value": 3294,
       "rank": 19,
       "rookie": false
      },
@@ -2852,7 +2843,7 @@
       "pos": "TE",
       "team": "SEA",
       "age": 24.6,
-      "value": 3299,
+      "value": 3282,
       "rank": 20,
       "rookie": false
      },
@@ -2861,8 +2852,8 @@
       "pos": "TE",
       "team": "NOS",
       "age": 30.2,
-      "value": 2755,
-      "rank": 29,
+      "value": 2715,
+      "rank": 30,
       "rookie": false
      },
      {
@@ -2870,7 +2861,7 @@
       "pos": "TE",
       "team": "SEA",
       "age": 23.7,
-      "value": 2263,
+      "value": 2244,
       "rank": 38,
       "rookie": false
      },
@@ -2879,8 +2870,8 @@
       "pos": "TE",
       "team": "BAL",
       "age": 24.8,
-      "value": 1771,
-      "rank": 48,
+      "value": 1825,
+      "rank": 47,
       "rookie": true
      }
     ],
@@ -2889,35 +2880,35 @@
       "name": "2027 1st from Los Muertos ",
       "year": "2027",
       "round": 1,
-      "value": 5915,
+      "value": 5906,
       "from": "Los Muertos "
      },
      {
       "name": "2028 1st from Los Muertos ",
       "year": "2028",
       "round": 1,
-      "value": 5405,
+      "value": 5418,
       "from": "Los Muertos "
      },
      {
       "name": "2029 1st from Los Muertos ",
       "year": "2029",
       "round": 1,
-      "value": 4965,
+      "value": 5002,
       "from": "Los Muertos "
      },
      {
       "name": "2027 2nd from Brendawg21",
       "year": "2027",
       "round": 2,
-      "value": 4563,
+      "value": 4569,
       "from": "Brendawg21"
      },
      {
       "name": "2029 2nd from Los Muertos ",
       "year": "2029",
       "round": 2,
-      "value": 3873,
+      "value": 3885,
       "from": "Los Muertos "
      },
      {
@@ -2931,7 +2922,7 @@
       "name": "2028 3rd from Los Muertos ",
       "year": "2028",
       "round": 3,
-      "value": 3030,
+      "value": 3040,
       "from": "Los Muertos "
      },
      {
@@ -2952,32 +2943,32 @@
       "name": "2029 3rd from Los Muertos ",
       "year": "2029",
       "round": 3,
-      "value": 2696,
+      "value": 2688,
       "from": "Los Muertos "
      },
      {
       "name": "2028 4th from Los Muertos ",
       "year": "2028",
       "round": 4,
-      "value": 2666,
+      "value": 2672,
       "from": "Los Muertos "
      },
      {
       "name": "2029 4th from Los Muertos ",
       "year": "2029",
       "round": 4,
-      "value": 2361,
+      "value": 2364,
       "from": "Los Muertos "
      }
     ]
    },
    "rid": 9,
    "groupValues": {
-    "qb": 12313,
-    "rb": 24649,
-    "wr": 46335,
-    "te": 16879,
-    "picks": 44682
+    "qb": 12310,
+    "rb": 25303,
+    "wr": 46196,
+    "te": 16786,
+    "picks": 44752
    },
    "counts": {
     "qb": 4,
@@ -2990,17 +2981,17 @@
     {
      "name": "Amon-Ra St. Brown",
      "pos": "WR",
-     "value": 7847
+     "value": 7855
     },
     {
      "name": "CeeDee Lamb",
      "pos": "WR",
-     "value": 7661
+     "value": 7614
     },
     {
      "name": "James Cook",
      "pos": "RB",
-     "value": 6539
+     "value": 6605
     }
    ],
    "team": "Los Muertos",
@@ -3009,9 +3000,9 @@
   {
    "rank": 8,
    "rawRank": 7,
-   "score": 73,
-   "total": 156918,
-   "adjTotal": 39405,
+   "score": 74,
+   "total": 157041,
+   "adjTotal": 39587,
    "avgAge": 25.9,
    "groups": {
     "qb": [
@@ -3020,8 +3011,8 @@
       "pos": "QB",
       "team": "CHI",
       "age": 25.1,
-      "value": 6229,
-      "rank": 3,
+      "value": 6262,
+      "rank": 2,
       "rookie": false
      },
      {
@@ -3029,7 +3020,7 @@
       "pos": "QB",
       "team": "KCC",
       "age": 31.2,
-      "value": 5262,
+      "value": 5275,
       "rank": 9,
       "rookie": false
      },
@@ -3038,7 +3029,7 @@
       "pos": "QB",
       "team": "TEN",
       "age": 24.6,
-      "value": 3834,
+      "value": 3889,
       "rank": 20,
       "rookie": false
      }
@@ -3049,8 +3040,8 @@
       "pos": "RB",
       "team": "NEP",
       "age": 24.2,
-      "value": 4191,
-      "rank": 34,
+      "value": 4218,
+      "rank": 32,
       "rookie": false
      },
      {
@@ -3058,8 +3049,8 @@
       "pos": "RB",
       "team": "SFO",
       "age": 25.2,
-      "value": 4013,
-      "rank": 35,
+      "value": 4062,
+      "rank": 36,
       "rookie": true
      },
      {
@@ -3067,8 +3058,8 @@
       "pos": "RB",
       "team": "CAR",
       "age": 23.4,
-      "value": 3437,
-      "rank": 45,
+      "value": 3510,
+      "rank": 44,
       "rookie": false
      },
      {
@@ -3076,8 +3067,8 @@
       "pos": "RB",
       "team": "JAC",
       "age": 26.2,
-      "value": 3151,
-      "rank": 49,
+      "value": 3055,
+      "rank": 51,
       "rookie": false
      },
      {
@@ -3085,8 +3076,17 @@
       "pos": "RB",
       "team": "PHI",
       "age": 25.3,
-      "value": 2809,
+      "value": 2815,
       "rank": 57,
+      "rookie": false
+     },
+     {
+      "name": "Tyrone Tracy",
+      "pos": "RB",
+      "team": "NYG",
+      "age": 27.1,
+      "value": 2340,
+      "rank": 66,
       "rookie": false
      },
      {
@@ -3094,25 +3094,16 @@
       "pos": "RB",
       "team": "MIN",
       "age": 23.2,
-      "value": 2346,
-      "rank": 65,
+      "value": 2293,
+      "rank": 69,
       "rookie": true
-     },
-     {
-      "name": "Tyrone Tracy",
-      "pos": "RB",
-      "team": "NYG",
-      "age": 27.1,
-      "value": 2325,
-      "rank": 67,
-      "rookie": false
      },
      {
       "name": "Samaje Perine",
       "pos": "RB",
       "team": "CIN",
       "age": 31.2,
-      "value": 2205,
+      "value": 2184,
       "rank": 74,
       "rookie": false
      },
@@ -3121,7 +3112,7 @@
       "pos": "RB",
       "team": "SFO",
       "age": 22.7,
-      "value": 2019,
+      "value": 2005,
       "rank": 82,
       "rookie": false
      },
@@ -3130,8 +3121,8 @@
       "pos": "RB",
       "team": "DET",
       "age": 27.8,
-      "value": 1721,
-      "rank": 89,
+      "value": 1788,
+      "rank": 88,
       "rookie": false
      },
      {
@@ -3139,8 +3130,8 @@
       "pos": "RB",
       "team": "DAL",
       "age": 28,
-      "value": 1318,
-      "rank": 102,
+      "value": 1332,
+      "rank": 101,
       "rookie": false
      }
     ],
@@ -3150,7 +3141,7 @@
       "pos": "WR",
       "team": "TEN",
       "age": 21.9,
-      "value": 6800,
+      "value": 6898,
       "rank": 8,
       "rookie": true
      },
@@ -3159,7 +3150,7 @@
       "pos": "WR",
       "team": "DAL",
       "age": 25.8,
-      "value": 6083,
+      "value": 6052,
       "rank": 17,
       "rookie": false
      },
@@ -3168,8 +3159,8 @@
       "pos": "WR",
       "team": "CLE",
       "age": 22.2,
-      "value": 5750,
-      "rank": 22,
+      "value": 5870,
+      "rank": 21,
       "rookie": true
      },
      {
@@ -3177,7 +3168,7 @@
       "pos": "WR",
       "team": "DET",
       "age": 25.7,
-      "value": 5417,
+      "value": 5467,
       "rank": 25,
       "rookie": false
      },
@@ -3186,8 +3177,8 @@
       "pos": "WR",
       "team": "HOU",
       "age": 24,
-      "value": 3684,
-      "rank": 53,
+      "value": 3683,
+      "rank": 55,
       "rookie": false
      },
      {
@@ -3195,7 +3186,7 @@
       "pos": "WR",
       "team": "LVR",
       "age": 24,
-      "value": 3026,
+      "value": 3038,
       "rank": 83,
       "rookie": false
      },
@@ -3204,8 +3195,8 @@
       "pos": "WR",
       "team": "PIT",
       "age": 29.2,
-      "value": 2727,
-      "rank": 92,
+      "value": 2714,
+      "rank": 91,
       "rookie": false
      },
      {
@@ -3213,8 +3204,8 @@
       "pos": "WR",
       "team": "CLE",
       "age": 27.6,
-      "value": 2509,
-      "rank": 99,
+      "value": 2511,
+      "rank": 100,
       "rookie": false
      },
      {
@@ -3222,8 +3213,8 @@
       "pos": "WR",
       "team": "WAS",
       "age": 28.8,
-      "value": 2469,
-      "rank": 104,
+      "value": 2405,
+      "rank": 107,
       "rookie": false
      },
      {
@@ -3231,7 +3222,7 @@
       "pos": "WR",
       "team": "NOS",
       "age": 24.3,
-      "value": 2204,
+      "value": 2196,
       "rank": 115,
       "rookie": true
      },
@@ -3240,8 +3231,8 @@
       "pos": "WR",
       "team": "LVR",
       "age": 24,
-      "value": 1815,
-      "rank": 128,
+      "value": 1817,
+      "rank": 127,
       "rookie": false
      },
      {
@@ -3249,8 +3240,8 @@
       "pos": "WR",
       "team": "NOS",
       "age": 23,
-      "value": 1685,
-      "rank": 138,
+      "value": 1656,
+      "rank": 137,
       "rookie": true
      },
      {
@@ -3258,7 +3249,7 @@
       "pos": "WR",
       "team": "LVR",
       "age": 24.2,
-      "value": 1606,
+      "value": 1609,
       "rank": 140,
       "rookie": true
      },
@@ -3267,8 +3258,8 @@
       "pos": "WR",
       "team": "BUF",
       "age": 27.2,
-      "value": 1580,
-      "rank": 143,
+      "value": 1561,
+      "rank": 145,
       "rookie": false
      }
     ],
@@ -3278,7 +3269,7 @@
       "pos": "TE",
       "team": "BUF",
       "age": 27.2,
-      "value": 3997,
+      "value": 3929,
       "rank": 11,
       "rookie": false
      },
@@ -3287,8 +3278,8 @@
       "pos": "TE",
       "team": "WAS",
       "age": 27.3,
-      "value": 3267,
-      "rank": 21,
+      "value": 3131,
+      "rank": 22,
       "rookie": false
      },
      {
@@ -3296,8 +3287,8 @@
       "pos": "TE",
       "team": "NEP",
       "age": 32,
-      "value": 2762,
-      "rank": 27,
+      "value": 2736,
+      "rank": 29,
       "rookie": false
      }
     ],
@@ -3306,49 +3297,49 @@
       "name": "2027 1st from druppert",
       "year": "2027",
       "round": 1,
-      "value": 5915,
+      "value": 5906,
       "from": "druppert"
      },
      {
       "name": "2028 1st from druppert",
       "year": "2028",
       "round": 1,
-      "value": 5405,
+      "value": 5418,
       "from": "druppert"
      },
      {
       "name": "2028 1st from Jimmy Marino",
       "year": "2028",
       "round": 1,
-      "value": 5405,
+      "value": 5418,
       "from": "Jimmy Marino"
      },
      {
       "name": "2029 1st from druppert",
       "year": "2029",
       "round": 1,
-      "value": 4965,
+      "value": 5002,
       "from": "druppert"
      },
      {
       "name": "2027 2nd from druppert",
       "year": "2027",
       "round": 2,
-      "value": 4563,
+      "value": 4569,
       "from": "druppert"
      },
      {
       "name": "2028 2nd from druppert",
       "year": "2028",
       "round": 2,
-      "value": 4152,
+      "value": 4122,
       "from": "druppert"
      },
      {
       "name": "2029 2nd from druppert",
       "year": "2029",
       "round": 2,
-      "value": 3873,
+      "value": 3885,
       "from": "druppert"
      },
      {
@@ -3369,46 +3360,46 @@
       "name": "2028 3rd from druppert",
       "year": "2028",
       "round": 3,
-      "value": 3030,
+      "value": 3040,
       "from": "druppert"
      },
      {
       "name": "2028 3rd from Jimmy Marino",
       "year": "2028",
       "round": 3,
-      "value": 3030,
+      "value": 3040,
       "from": "Jimmy Marino"
      },
      {
       "name": "2029 3rd from druppert",
       "year": "2029",
       "round": 3,
-      "value": 2696,
+      "value": 2688,
       "from": "druppert"
      },
      {
       "name": "2028 4th from druppert",
       "year": "2028",
       "round": 4,
-      "value": 2666,
+      "value": 2672,
       "from": "druppert"
      },
      {
       "name": "2029 4th from druppert",
       "year": "2029",
       "round": 4,
-      "value": 2361,
+      "value": 2364,
       "from": "druppert"
      }
     ]
    },
    "rid": 5,
    "groupValues": {
-    "qb": 15325,
-    "rb": 29535,
-    "wr": 47355,
-    "te": 10026,
-    "picks": 54677
+    "qb": 15426,
+    "rb": 29602,
+    "wr": 47477,
+    "te": 9796,
+    "picks": 54740
    },
    "counts": {
     "qb": 3,
@@ -3421,17 +3412,17 @@
     {
      "name": "Carnell Tate",
      "pos": "WR",
-     "value": 6800
+     "value": 6898
     },
     {
      "name": "Caleb Williams",
      "pos": "QB",
-     "value": 6229
+     "value": 6262
     },
     {
      "name": "George Pickens",
      "pos": "WR",
-     "value": 6083
+     "value": 6052
     }
    ],
    "team": "druppert",
@@ -3440,9 +3431,9 @@
   {
    "rank": 9,
    "rawRank": 9,
-   "score": 64,
-   "total": 140564,
-   "adjTotal": 34496,
+   "score": 65,
+   "total": 140851,
+   "adjTotal": 34655,
    "avgAge": 25.2,
    "groups": {
     "qb": [
@@ -3451,7 +3442,7 @@
       "pos": "QB",
       "team": "BAL",
       "age": 29.9,
-      "value": 5505,
+      "value": 5489,
       "rank": 7,
       "rookie": false
      },
@@ -3460,7 +3451,7 @@
       "pos": "QB",
       "team": "CAR",
       "age": 25.4,
-      "value": 4255,
+      "value": 4329,
       "rank": 15,
       "rookie": false
      },
@@ -3469,7 +3460,7 @@
       "pos": "QB",
       "team": "MIN",
       "age": 29.4,
-      "value": 2342,
+      "value": 2322,
       "rank": 34,
       "rookie": false
      }
@@ -3480,8 +3471,8 @@
       "pos": "RB",
       "team": "ARI",
       "age": 21.5,
-      "value": 6521,
-      "rank": 7,
+      "value": 6528,
+      "rank": 6,
       "rookie": true
      },
      {
@@ -3489,8 +3480,8 @@
       "pos": "RB",
       "team": "SEA",
       "age": 23.2,
-      "value": 4802,
-      "rank": 25,
+      "value": 4883,
+      "rank": 23,
       "rookie": true
      },
      {
@@ -3498,7 +3489,7 @@
       "pos": "RB",
       "team": "MIA",
       "age": 22.9,
-      "value": 4297,
+      "value": 4244,
       "rank": 30,
       "rookie": false
      },
@@ -3507,7 +3498,7 @@
       "pos": "RB",
       "team": "CLE",
       "age": 22.2,
-      "value": 3706,
+      "value": 3778,
       "rank": 41,
       "rookie": false
      },
@@ -3516,7 +3507,7 @@
       "pos": "RB",
       "team": "TEN",
       "age": 22.9,
-      "value": 3087,
+      "value": 3088,
       "rank": 50,
       "rookie": true
      },
@@ -3525,8 +3516,8 @@
       "pos": "RB",
       "team": "WAS",
       "age": 27.9,
-      "value": 2935,
-      "rank": 53,
+      "value": 2879,
+      "rank": 54,
       "rookie": false
      },
      {
@@ -3534,7 +3525,7 @@
       "pos": "RB",
       "team": "WAS",
       "age": 23.3,
-      "value": 1655,
+      "value": 1646,
       "rank": 90,
       "rookie": false
      },
@@ -3543,8 +3534,8 @@
       "pos": "RB",
       "team": "FA",
       "age": 28.8,
-      "value": 531,
-      "rank": 140,
+      "value": 529,
+      "rank": 139,
       "rookie": false
      }
     ],
@@ -3554,7 +3545,7 @@
       "pos": "WR",
       "team": "PHI",
       "age": 28.1,
-      "value": 5604,
+      "value": 5582,
       "rank": 24,
       "rookie": false
      },
@@ -3563,8 +3554,8 @@
       "pos": "WR",
       "team": "NYG",
       "age": 23.3,
-      "value": 4235,
-      "rank": 37,
+      "value": 4156,
+      "rank": 39,
       "rookie": true
      },
      {
@@ -3572,8 +3563,8 @@
       "pos": "WR",
       "team": "HOU",
       "age": 24.3,
-      "value": 3980,
-      "rank": 44,
+      "value": 3966,
+      "rank": 43,
       "rookie": false
      },
      {
@@ -3581,17 +3572,8 @@
       "pos": "WR",
       "team": "BUF",
       "age": 26.9,
-      "value": 3627,
-      "rank": 55,
-      "rookie": false
-     },
-     {
-      "name": "Tank Dell",
-      "pos": "WR",
-      "team": "HOU",
-      "age": 27.1,
-      "value": 3463,
-      "rank": 56,
+      "value": 3716,
+      "rank": 53,
       "rookie": false
      },
      {
@@ -3599,8 +3581,17 @@
       "pos": "WR",
       "team": "PIT",
       "age": 29,
-      "value": 3424,
-      "rank": 61,
+      "value": 3426,
+      "rank": 57,
+      "rookie": false
+     },
+     {
+      "name": "Tank Dell",
+      "pos": "WR",
+      "team": "HOU",
+      "age": 27.1,
+      "value": 3421,
+      "rank": 59,
       "rookie": false
      },
      {
@@ -3608,8 +3599,8 @@
       "pos": "WR",
       "team": "LAC",
       "age": 24.8,
-      "value": 3375,
-      "rank": 63,
+      "value": 3310,
+      "rank": 66,
       "rookie": false
      },
      {
@@ -3617,8 +3608,8 @@
       "pos": "WR",
       "team": "LAC",
       "age": 25.3,
-      "value": 3136,
-      "rank": 78,
+      "value": 3210,
+      "rank": 73,
       "rookie": false
      },
      {
@@ -3626,8 +3617,8 @@
       "pos": "WR",
       "team": "ATL",
       "age": 22.7,
-      "value": 3016,
-      "rank": 84,
+      "value": 3044,
+      "rank": 82,
       "rookie": true
      },
      {
@@ -3635,8 +3626,8 @@
       "pos": "WR",
       "team": "CLE",
       "age": 22.8,
-      "value": 1949,
-      "rank": 122,
+      "value": 1982,
+      "rank": 123,
       "rookie": false
      },
      {
@@ -3644,8 +3635,8 @@
       "pos": "WR",
       "team": "CAR",
       "age": 25.9,
-      "value": 1760,
-      "rank": 132,
+      "value": 1757,
+      "rank": 131,
       "rookie": false
      },
      {
@@ -3653,8 +3644,8 @@
       "pos": "WR",
       "team": "LAC",
       "age": 23.4,
-      "value": 1654,
-      "rank": 139,
+      "value": 1644,
+      "rank": 138,
       "rookie": true
      }
     ],
@@ -3664,8 +3655,8 @@
       "pos": "TE",
       "team": "NYJ",
       "age": 21.8,
-      "value": 4493,
-      "rank": 10,
+      "value": 4591,
+      "rank": 9,
       "rookie": true
      },
      {
@@ -3673,7 +3664,7 @@
       "pos": "TE",
       "team": "ATL",
       "age": 26.2,
-      "value": 3836,
+      "value": 3827,
       "rank": 12,
       "rookie": false
      },
@@ -3682,7 +3673,7 @@
       "pos": "TE",
       "team": "NEP",
       "age": 22.8,
-      "value": 3705,
+      "value": 3779,
       "rank": 13,
       "rookie": true
      },
@@ -3691,7 +3682,7 @@
       "pos": "TE",
       "team": "DAL",
       "age": 27.9,
-      "value": 2945,
+      "value": 2952,
       "rank": 25,
       "rookie": false
      }
@@ -3701,42 +3692,42 @@
       "name": "2027 1st from The Uncletaker",
       "year": "2027",
       "round": 1,
-      "value": 5915,
+      "value": 5906,
       "from": "The Uncletaker"
      },
      {
       "name": "2028 1st from Brendawg21",
       "year": "2028",
       "round": 1,
-      "value": 5405,
+      "value": 5418,
       "from": "Brendawg21"
      },
      {
       "name": "2028 1st from The Uncletaker",
       "year": "2028",
       "round": 1,
-      "value": 5405,
+      "value": 5418,
       "from": "The Uncletaker"
      },
      {
       "name": "2029 1st from Brendawg21",
       "year": "2029",
       "round": 1,
-      "value": 4965,
+      "value": 5002,
       "from": "Brendawg21"
      },
      {
       "name": "2028 2nd from Brendawg21",
       "year": "2028",
       "round": 2,
-      "value": 4152,
+      "value": 4122,
       "from": "Brendawg21"
      },
      {
       "name": "2029 2nd from Brendawg21",
       "year": "2029",
       "round": 2,
-      "value": 3873,
+      "value": 3885,
       "from": "Brendawg21"
      },
      {
@@ -3750,7 +3741,7 @@
       "name": "2028 3rd from Brendawg21",
       "year": "2028",
       "round": 3,
-      "value": 3030,
+      "value": 3040,
       "from": "Brendawg21"
      },
      {
@@ -3764,32 +3755,32 @@
       "name": "2029 3rd from Brendawg21",
       "year": "2029",
       "round": 3,
-      "value": 2696,
+      "value": 2688,
       "from": "Brendawg21"
      },
      {
       "name": "2028 4th from Brendawg21",
       "year": "2028",
       "round": 4,
-      "value": 2666,
+      "value": 2672,
       "from": "Brendawg21"
      },
      {
       "name": "2029 4th from Brendawg21",
       "year": "2029",
       "round": 4,
-      "value": 2361,
+      "value": 2364,
       "from": "Brendawg21"
      }
     ]
    },
    "rid": 10,
    "groupValues": {
-    "qb": 12102,
-    "rb": 27534,
-    "wr": 39223,
-    "te": 14979,
-    "picks": 46726
+    "qb": 12140,
+    "rb": 27575,
+    "wr": 39214,
+    "te": 15149,
+    "picks": 46773
    },
    "counts": {
     "qb": 3,
@@ -3802,17 +3793,17 @@
     {
      "name": "Jeremiyah Love",
      "pos": "RB",
-     "value": 6521
+     "value": 6528
     },
     {
      "name": "DeVonta Smith",
      "pos": "WR",
-     "value": 5604
+     "value": 5582
     },
     {
      "name": "Lamar Jackson",
      "pos": "QB",
-     "value": 5505
+     "value": 5489
     }
    ],
    "team": "Brendawg21",
@@ -3822,8 +3813,8 @@
    "rank": 10,
    "rawRank": 10,
    "score": 51,
-   "total": 126404,
-   "adjTotal": 27838,
+   "total": 123769,
+   "adjTotal": 27296,
    "avgAge": 27.4,
    "groups": {
     "qb": [
@@ -3832,7 +3823,7 @@
       "pos": "QB",
       "team": "LVR",
       "age": 23.2,
-      "value": 4750,
+      "value": 4786,
       "rank": 12,
       "rookie": true
      },
@@ -3841,7 +3832,7 @@
       "pos": "QB",
       "team": "NOS",
       "age": 27.2,
-      "value": 3775,
+      "value": 3736,
       "rank": 21,
       "rookie": false
      },
@@ -3850,7 +3841,7 @@
       "pos": "QB",
       "team": "MIN",
       "age": 38.3,
-      "value": 2945,
+      "value": 2940,
       "rank": 29,
       "rookie": false
      },
@@ -3859,7 +3850,7 @@
       "pos": "QB",
       "team": "CLE",
       "age": 31.2,
-      "value": 1485,
+      "value": 1478,
       "rank": 41,
       "rookie": false
      },
@@ -3868,7 +3859,7 @@
       "pos": "QB",
       "team": "NEP",
       "age": 28.4,
-      "value": 406,
+      "value": 417,
       "rank": 78,
       "rookie": false
      }
@@ -3879,8 +3870,8 @@
       "pos": "RB",
       "team": "JAC",
       "age": 23.8,
-      "value": 5993,
-      "rank": 11,
+      "value": 6038,
+      "rank": 9,
       "rookie": false
      },
      {
@@ -3888,8 +3879,8 @@
       "pos": "RB",
       "team": "PIT",
       "age": 28.1,
-      "value": 4713,
-      "rank": 26,
+      "value": 4668,
+      "rank": 27,
       "rookie": false
      },
      {
@@ -3897,17 +3888,8 @@
       "pos": "RB",
       "team": "PHI",
       "age": 29.8,
-      "value": 4452,
+      "value": 4410,
       "rank": 29,
-      "rookie": false
-     },
-     {
-      "name": "David Montgomery",
-      "pos": "RB",
-      "team": "HOU",
-      "age": 29.5,
-      "value": 3240,
-      "rank": 47,
       "rookie": false
      },
      {
@@ -3915,8 +3897,17 @@
       "pos": "RB",
       "team": "PIT",
       "age": 28.5,
-      "value": 3192,
+      "value": 3180,
       "rank": 48,
+      "rookie": false
+     },
+     {
+      "name": "David Montgomery",
+      "pos": "RB",
+      "team": "HOU",
+      "age": 29.5,
+      "value": 3162,
+      "rank": 49,
       "rookie": false
      },
      {
@@ -3924,8 +3915,8 @@
       "pos": "RB",
       "team": "MIN",
       "age": 32,
-      "value": 2969,
-      "rank": 52,
+      "value": 2914,
+      "rank": 53,
       "rookie": false
      },
      {
@@ -3933,8 +3924,8 @@
       "pos": "RB",
       "team": "GBP",
       "age": 23.3,
-      "value": 2568,
-      "rank": 59,
+      "value": 2487,
+      "rank": 63,
       "rookie": false
      }
     ],
@@ -3944,7 +3935,7 @@
       "pos": "WR",
       "team": "GBP",
       "age": 27.6,
-      "value": 6259,
+      "value": 6293,
       "rank": 16,
       "rookie": false
      },
@@ -3953,8 +3944,8 @@
       "pos": "WR",
       "team": "LAR",
       "age": 34,
-      "value": 3875,
-      "rank": 47,
+      "value": 3809,
+      "rank": 48,
       "rookie": false
      },
      {
@@ -3962,8 +3953,8 @@
       "pos": "WR",
       "team": "NEP",
       "age": 29.5,
-      "value": 3779,
-      "rank": 51,
+      "value": 3692,
+      "rank": 54,
       "rookie": false
      },
      {
@@ -3971,8 +3962,8 @@
       "pos": "WR",
       "team": "NEP",
       "age": 26.7,
-      "value": 3353,
-      "rank": 65,
+      "value": 3317,
+      "rank": 64,
       "rookie": false
      },
      {
@@ -3980,7 +3971,7 @@
       "pos": "WR",
       "team": "TEN",
       "age": 23.5,
-      "value": 3314,
+      "value": 3303,
       "rank": 68,
       "rookie": false
      },
@@ -3989,8 +3980,8 @@
       "pos": "WR",
       "team": "HOU",
       "age": 24.3,
-      "value": 3305,
-      "rank": 69,
+      "value": 3279,
+      "rank": 70,
       "rookie": false
      },
      {
@@ -3998,7 +3989,7 @@
       "pos": "WR",
       "team": "JAC",
       "age": 23.7,
-      "value": 3103,
+      "value": 3140,
       "rank": 79,
       "rookie": true
      },
@@ -4007,8 +3998,8 @@
       "pos": "WR",
       "team": "HOU",
       "age": 26.5,
-      "value": 2984,
-      "rank": 86,
+      "value": 3014,
+      "rank": 85,
       "rookie": false
      },
      {
@@ -4016,7 +4007,7 @@
       "pos": "WR",
       "team": "PHI",
       "age": 25.5,
-      "value": 2962,
+      "value": 2915,
       "rank": 88,
       "rookie": false
      },
@@ -4025,7 +4016,7 @@
       "pos": "WR",
       "team": "NOS",
       "age": 29,
-      "value": 2874,
+      "value": 2831,
       "rank": 90,
       "rookie": false
      },
@@ -4034,8 +4025,8 @@
       "pos": "WR",
       "team": "GBP",
       "age": 25.1,
-      "value": 2421,
-      "rank": 109,
+      "value": 2398,
+      "rank": 108,
       "rookie": false
      },
      {
@@ -4043,17 +4034,8 @@
       "pos": "WR",
       "team": "KCC",
       "age": 26.4,
-      "value": 2256,
-      "rank": 113,
-      "rookie": false
-     },
-     {
-      "name": "Jahan Dotson",
-      "pos": "WR",
-      "team": "ATL",
-      "age": 26.7,
-      "value": 2019,
-      "rank": 121,
+      "value": 2273,
+      "rank": 112,
       "rookie": false
      },
      {
@@ -4061,8 +4043,17 @@
       "pos": "WR",
       "team": "PIT",
       "age": 25.2,
-      "value": 1564,
-      "rank": 145,
+      "value": 1517,
+      "rank": 147,
+      "rookie": false
+     },
+     {
+      "name": "Anthony Gould",
+      "pos": "WR",
+      "team": "IND",
+      "age": 25.7,
+      "value": 0,
+      "rank": 691,
       "rookie": false
      }
     ],
@@ -4072,8 +4063,8 @@
       "pos": "TE",
       "team": "GBP",
       "age": 26.1,
-      "value": 4655,
-      "rank": 9,
+      "value": 4561,
+      "rank": 10,
       "rookie": false
      },
      {
@@ -4081,7 +4072,7 @@
       "pos": "TE",
       "team": "PIT",
       "age": 28.1,
-      "value": 2975,
+      "value": 2966,
       "rank": 24,
       "rookie": false
      },
@@ -4090,8 +4081,8 @@
       "pos": "TE",
       "team": "PIT",
       "age": 25.3,
-      "value": 2759,
-      "rank": 28,
+      "value": 2762,
+      "rank": 27,
       "rookie": false
      },
      {
@@ -4099,8 +4090,8 @@
       "pos": "TE",
       "team": "GBP",
       "age": 26.3,
-      "value": 1538,
-      "rank": 56,
+      "value": 1542,
+      "rank": 55,
       "rookie": false
      }
     ],
@@ -4109,21 +4100,21 @@
       "name": "2029 1st from Jimmy Marino",
       "year": "2029",
       "round": 1,
-      "value": 4965,
+      "value": 5002,
       "from": "Jimmy Marino"
      },
      {
       "name": "2028 2nd from Jimmy Marino",
       "year": "2028",
       "round": 2,
-      "value": 4152,
+      "value": 4122,
       "from": "Jimmy Marino"
      },
      {
       "name": "2029 2nd from Jimmy Marino",
       "year": "2029",
       "round": 2,
-      "value": 3873,
+      "value": 3885,
       "from": "Jimmy Marino"
      },
      {
@@ -4151,32 +4142,32 @@
       "name": "2029 3rd from Jimmy Marino",
       "year": "2029",
       "round": 3,
-      "value": 2696,
+      "value": 2688,
       "from": "Jimmy Marino"
      },
      {
       "name": "2028 4th from Jimmy Marino",
       "year": "2028",
       "round": 4,
-      "value": 2666,
+      "value": 2672,
       "from": "Jimmy Marino"
      },
      {
       "name": "2029 4th from Jimmy Marino",
       "year": "2029",
       "round": 4,
-      "value": 2361,
+      "value": 2364,
       "from": "Jimmy Marino"
      }
     ]
    },
    "rid": 3,
    "groupValues": {
-    "qb": 13361,
-    "rb": 27127,
-    "wr": 44068,
-    "te": 11927,
-    "picks": 29921
+    "qb": 13357,
+    "rb": 26859,
+    "wr": 41781,
+    "te": 11831,
+    "picks": 29941
    },
    "counts": {
     "qb": 5,
@@ -4189,17 +4180,17 @@
     {
      "name": "Christian Watson",
      "pos": "WR",
-     "value": 6259
+     "value": 6293
     },
     {
      "name": "Bhayshul Tuten",
      "pos": "RB",
-     "value": 5993
+     "value": 6038
     },
     {
      "name": "Fernando Mendoza",
      "pos": "QB",
-     "value": 4750
+     "value": 4786
     }
    ],
    "team": "Jimmy Marino",

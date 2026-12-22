@@ -3,7 +3,7 @@
   "league": "Any Given Sunday",
   "sport": "nfl",
   "currentSeason": 2026,
-  "currentStatus": "in_season",
+  "currentStatus": "post_season",
   "myRoster": 2,
   "leagueIds": {
    "2022": "824480390063464448",
@@ -12,7 +12,7 @@
    "2025": "1188252569615093760",
    "2026": "1329967656165462016"
   },
-  "generated": "2026-12-16",
+  "generated": "2026-12-22",
   "source": "Sleeper public API"
  },
  "teams": {
